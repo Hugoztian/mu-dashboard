@@ -1,39 +1,69 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-11-28 07:43 SGT",
- "from": "2026-11-21",
- "to": "2026-11-28",
+ "updated": "2026-11-30 07:40 SGT",
+ "from": "2026-11-23",
+ "to": "2026-11-30",
  "items": [
   {
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "headline": "Ratings (buy/hold/sell): 26/1/0 → 26/2/0 — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "rating"
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-30",
+   "headline": "No US session since the 27 Nov half-day (weekend 28–29 Nov); MU's last close is still $646.95. At that price MU trades at ~3.70x FY27 (Aug-2027) consensus EPS of $174.66 and ~2.99x FY28 consensus of $216.17 (Nasdaq.com / Zacks, 30 Nov). Next US session Mon 30 Nov (ET); Huang's closed-door House interview is 1 Dec and his public Senate Banking testimony 3 Dec (Nasdaq.com; Nasdaq.com / Zacks, 2026-11-30)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "kind": "price"
+  },
+  {
+   "date": "2026-11-30",
    "headline": "FY27 consensus EPS: $174.19 → $174.66 (+0.3%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "headline": "FY28 consensus EPS: $212.33 → $216.17 (+1.8%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "headline": "Mean price target: $1,624.42 → $1,573.52 (-3.1%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "headline": "Low price target: $1,200.00 → $775.00 (-35.4%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
+  },
+  {
+   "date": "2026-11-30",
+   "headline": "Analyst note (KB Securities, third-party opinion, 30 Nov): KB's research head Kim Dong-won argues the 2028–29 memory oversupply case needs several uncertain assumptions at once (slower AI investment, slower demand growth, new lines fully running from 2028). KB estimates HBM's share of DRAM wafer input at the three big makers rises from 22% in 2026 to 32% in 2027 (est.), limiting conventional DRAM supply, and notes customers are paying prepayments and signing LTAs to lock in 2028–29 volumes. Top picks: Samsung and SK hynix (Micron not rated in the article) (Hankyung (KB Securities), 2026-11-30)",
+   "url": "https://www.hankyung.com/article/2026113077396",
+   "kind": "news"
+  },
+  {
+   "date": "2026-11-30",
+   "headline": "Market size (Omdia, third-party est., 29 Nov): the 2026 memory market is projected at ~$970B, 4.2x 2025's $230B; 3Q26 DRAM revenue $184.6B (+345% y/y) and NAND $114.6B (+516% y/y). NAND outlook diverges from DRAM: TrendForce sees NAND contract prices down up to 5% q/q in 1Q27 as PC/phone makers cut storage content and makers add capacity. Counterpoint puts YMTC's 2Q26 NAND share at 14% (from 9%) vs Samsung 28% and SK hynix 19% (est.); Samsung plans to present 500-layer-class NAND research at ISSCC in Feb 2027 (The Kukmin Daily (citing Omdia, TrendForce, Counterpoint), 2026-11-30)",
+   "url": "https://www.kmib.co.kr/en/article/20261129501542",
+   "kind": "news"
+  },
+  {
+   "date": "2026-11-29",
+   "headline": "Export policy: Indonesia will seek clarification from Washington on the 19 Nov BIS licence rule after Nvidia told partners to suspend AI server deliveries to Indonesia, Malaysia, Singapore and Thailand. Dell and Super Micro have told buyers in the four countries that Nvidia-based orders are held at factories (FT); regional cloud providers have a 90-day deadline to obtain licences. Indirect for Micron via HBM/server DRAM demand in Southeast Asian data centres; Nvidia has not publicly confirmed a resumption date (ASEAN Coverage (citing CNBC Indonesia, FT), 2026-11-29)",
+   "url": "https://tech.aseancoverage.com/news/indonesia-plans-us-talks-after-nvidia-orders-ai-server-shipment-freeze/n7348",
+   "kind": "news"
+  },
+  {
+   "date": "2026-11-28",
+   "headline": "Pricing vs shares: DRAMeXchange DDR5 16Gb spot was $60.8 on 26 Nov, +126.9% y/y and ~32% above June, while Samsung and SK hynix shares are down 52.7% and 63.9% from June peaks. DDR5 16Gb contract rose from $8.7 (Oct 2025) to $50 (end-Oct 2026). Korea's DRAM export unit price hit $79,901/kg in October (3.9x y/y). Spot momentum is fading: DDR4 spot has declined and DDR5 spot has been largely flat in November (MoneyToday (citing DRAMeXchange, Korea Customs Service), 2026-11-28)",
+   "url": "https://www.mt.co.kr/en/industry/2026/11/28/2026112716110753675",
+   "kind": "news"
   },
   {
    "date": "2026-11-28",
@@ -52,6 +82,12 @@
    "headline": "MU +7.60% to $646.95 on 27 Nov (half-day session, 1:00 pm ET close; range $607.27–$654.33, ~26.9M shares) from $601.25 on 25 Nov, as investors bought beaten-down AI chip names after Thanksgiving. SOX +4.7%, Nasdaq +2.31%, S&P 500 +1.60%; SanDisk +15.96%, Seagate +7.90%, Western Digital +7.22%, Nvidia +0.8%. MU ended after-hours at $645.66 (−0.20%, 4:59 pm ET). MU is still ~47% below its 25 Jun closing high of $1,213.56 (Reuters (via Investing.com); Nasdaq.com, 2026-11-27)",
    "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
    "kind": "price"
+  },
+  {
+   "date": "2026-11-27",
+   "headline": "Taiwan labour: the Taoyuan union's 2 Dec counter-proposal will seek 15% of operating profit written into the profit-share base (vs Samsung 10.5% and SK hynix 10%) and opposes the '8+2-year' no-strike peace clause and 12-month cooling-off period in Micron's draft collective agreement. Phison CEO Pua Khein-Seng said Phison dropped plans for a Taoyuan R&D centre over the dispute. Commentator Hsieh Chin-ho said Micron executives told him the board could pause NT$1.6T of Taiwan investment or close the Taoyuan fab (~15–20% of capacity, per Hsieh); Taoyuan's mayor called closure talk unconfirmed. Third mediation 4 Dec 09:00 (Global Views Monthly, 2026-11-27)",
+   "url": "https://www.gvm.com.tw/article/134904",
+   "kind": "news"
   },
   {
    "date": "2026-11-27",
@@ -229,6 +265,12 @@
   },
   {
    "date": "2026-11-24",
+   "headline": "Third-party opinion (SALP Letter 5, 24 Nov): Leopold Aschenbrenner's Situational Awareness LP, after a 67% net drawdown in July, is bullish on the memory complex, arguing RL training and agentic KV caches are memory-bandwidth bound. It says memory makers trade near 1x 2027E earnings and 1x end-2027 book; it names SK hynix (~2x 2027E earnings after falling two-thirds from its peak), Kioxia (<1x 2027E) and Sandisk, and does not name Micron. For comparison, MU at $646.95 trades at ~3.70x FY27 consensus EPS of $174.66 (Nasdaq.com / Zacks, 30 Nov). SALP's figures are its own estimates (Situational Awareness LP, Letter 5 (Q3 2026), third-party opinion; via Sulat News, 2026-11-24)",
+   "url": "https://news.sulat.com/2026/11/28/situational-awareness-letter/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-11-24",
    "headline": "Spot pricing (TrendForce / DRAMeXchange, third-party, 24 Nov GMT+8): DDR5 16Gb $60.833 (+0.22%), DDR4 16Gb $78.25 (−0.32%), DDR4 8Gb $43.321 (−0.49%). Bank of America (via TechRadar, 24 Nov) puts 512Gb NAND wafer spot at $14.30 (−12% w/w, −32% q/q), expects PC/phone NAND contract −5–10% in 1Q27, and keeps DRAM contract forecasts of +8% in 4Q26 and +5% in 1Q27 (estimates) (TrendForce / DRAMeXchange; TechRadar (Bank of America est.), 2026-11-24)",
    "url": "https://www.trendforce.com/price/dram/dram_contract",
    "kind": "news"
@@ -291,30 +333,6 @@
    "date": "2026-11-23",
    "headline": "Competitor targets (Goldman Sachs, third-party est., report dated 22 Nov): Goldman cut Samsung Electronics' target to ₩350,000 from ₩500,000 and SK hynix's to ₩2.0M from ₩3.5M (both still Buy). It sees the shortage persisting through 2027, then CXMT supply and weaker PC/phone demand shrinking the DRAM shortfall from 5.1% in 2027 to 1.2% in 2028, with conventional DRAM prices about −19% to −20% and NAND about −20% in 2028; HBM market $60B (2026) → $200B (2027) → $237B (2028) (Chosun Biz (Goldman Sachs est.); Maeil Business, 2026-11-23)",
    "url": "https://biz.chosun.com/en/en-finance/2026/11/23/RXXK5VX6ZFAZNF5XXNVNGKYQUA/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-22",
-   "headline": "HBM demand debate (third-party est.): SemiAnalysis reportedly cut its 2028 global HBM bit-demand forecast by ~30% and its 2028 AI-accelerator spending forecast to $758B from $1.054T; KB Securities sees 2027 HBM demand split Nvidia 38%, Google 37%, AMD 13%. SK hynix's largest customer (presumed Nvidia) fell to 14.8% of its 9M 2026 sales from 27% a year earlier; Samsung and SK hynix filings note contract volumes can change with customer demand (Korea JoongAng Daily (KB Securities, SemiAnalysis estimates), 2026-11-22)",
-   "url": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-face-ai-memory-doubts-despite-record-profits-as-shares-slide/12984231",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-22",
-   "headline": "Bear view (third-party opinion): Objective Analysis founder Jim Handy told The Korea Times the memory price surge is 'temporary' and that hyperscalers spending ~40% of revenue on capex are likely to slow at some point, which would cause memory prices to collapse, possibly back to 2024 levels; he did not give a timing (The Korea Times, 2026-11-22)",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261122/cover-story-ai-spending-binge-puts-samsung-sk-at-risk-of-memory-price-collapse",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-22",
-   "headline": "Analyst note (Citi, third-party est.): Atif Malik reiterated Buy and a $1,300 target, calling the memory sell-off overdone; Citi estimates that even if Nvidia-related financing (~14% of hyperscaler capex by its assumption) stopped completely, total DRAM demand would fall only ~12% and NAND ~7%, and expects DRAM and HBM supply to stay constrained through 2027–28, with tighter US equipment curbs limiting bit growth at China fabs (Investing.com; GuruFocus; TipRanks, 2026-11-22)",
-   "url": "https://www.investing.com/news/analyst-ratings/should-you-buy-the-massive-dip-in-memory-stocks-citi-weighs-in-5044137",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-21",
-   "headline": "Largest HBM customer: The New York Times reported on 21 Nov that the SEC's inquiry into Nvidia's accounting is at an early stage and may end without charges; its focus is unconfirmed, and reports note Nvidia's 2025 switch to reporting regional sales by customer headquarters, which removed Singapore from its breakdown. Nvidia and the SEC have not commented; Bloomberg separately reports California's attorney general says his probe also covers potential criminal violations of state law (AFP (via France 24); The New York Times, 2026-11-21)",
-   "url": "https://www.france24.com/en/live-news/20261121-nvidia-faces-us-accounting-probe-amid-deepening-turmoil-media",
    "kind": "news"
   }
  ]
