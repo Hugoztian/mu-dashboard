@@ -1,39 +1,45 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-01 07:45 SGT",
- "from": "2026-11-24",
- "to": "2026-12-01",
+ "updated": "2026-12-02 07:40 SGT",
+ "from": "2026-11-25",
+ "to": "2026-12-02",
  "items": [
   {
-   "date": "2026-12-01",
-   "headline": "Ratings (buy/hold/sell): 26/1/0 → 26/2/0 — Nasdaq.com / Zacks",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
-   "kind": "rating"
-  },
-  {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "headline": "FY27 consensus EPS: $174.19 → $174.66 (+0.3%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "headline": "FY28 consensus EPS: $212.33 → $216.17 (+1.8%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-01",
-   "headline": "Mean price target: $1,624.42 → $1,573.52 (-3.1%) — Nasdaq.com / Zacks",
+   "date": "2026-12-02",
+   "headline": "Mean price target: $1,592.96 → $1,576.35 (-1.0%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
+   "date": "2026-12-02",
+   "headline": "Analyst note (KB Securities, third-party opinion, 2 Dec): KB sees no sign of major customers cutting AI data-centre spending or memory demand after the US midterms; memory inventory is at a record low of under 10 days and fulfilment rates are only 50–60% for DRAM and 60–70% for NAND (est.). KB caps 2027 DRAM industry bit-shipment growth at ~20% vs ~26% demand growth (est.) and says Samsung has completed 2027 HBM4 price talks with prices up ~150% (report); Samsung has LTAs with 10 major customers, aiming to cover 70% of capacity (The Asia Business Daily (KB Securities), 2026-12-02)",
+   "url": "https://view.asiae.co.kr/en/article/stock-disclosure/2026120116123322315",
+   "kind": "news"
+  },
+  {
    "date": "2026-12-01",
-   "headline": "Low price target: $1,200.00 → $775.00 (-35.4%) — Nasdaq.com / Zacks",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
-   "kind": "estimate"
+   "headline": "MU closed $731.58 on 2026-12-01, +16.2% vs $629.79 on 2026-11-24 (Nasdaq.com official closes)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "MU +5.96% to $731.58 on Tue 1 Dec (from $690.46; day range $686.64–$738.30, ~36M shares; after hours $723.52, −1.10%, 6:34 pm ET per Nasdaq.com), a third straight gain, after CEO Mehrotra and CFO Murphy told the UBS Global Technology and AI Conference that supply stays tight and 2027–28 will be tighter than 2026. MU is now ~40% below its 25 Jun closing high of $1,213.56; ~4.19x FY27 consensus EPS of $174.66 (Nasdaq/Zacks) (Nasdaq.com; Investing.com; TipRanks, 2026-12-01)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "kind": "price"
   },
   {
    "date": "2026-12-01",
@@ -42,10 +48,52 @@
    "kind": "news"
   },
   {
-   "date": "2026-11-30",
-   "headline": "MU closed $690.46 on 2026-11-30, -2.4% vs $707.70 on 2026-11-23 (Nasdaq.com official closes)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
+   "date": "2026-12-01",
+   "headline": "Exec comments (UBS Global Technology and AI Conference, 1 Dec; CEO Mehrotra, CFO Murphy): current-quarter pricing is in line with strong recent trends; DRAM and NAND supply stays tight and 2027–28 will be tighter than 2026. Micron has signed more strategic customer agreements since the 26 disclosed at FQ4, some running to 2031 and beyond; later SCAs carry higher ceiling prices, with floors above prior peak-margin levels, and many have take-or-pay terms ($32B of customer deposits/commitments as of FQ4). Bit growth seen in the low 20s% in 2027–28 as HBM trade ratios and larger LPDDR6 dies absorb wafers; ID1 and Tongluo online mid-2027, Japan and ID2 mid-2028; construction rises to nearly half of FY27 capex (no explicit FY27 capex guide; market expects mid-$50Bs). Murphy: FQ4 free cash flow $33B, FQ1 expected higher; buybacks start 9 Dec, programmatic and opportunistic. Micron says it keeps a two-to-three-node lead over Chinese rivals and that lack of EUV access is a disadvantage for them (Investing.com (UBS conference transcript); TipRanks, 2026-12-01)",
+   "url": "https://www.investing.com/news/transcripts/micron-at-ubs-tech-conference-ai-demand-boosts-visibility-93CH-5059187",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Korea November exports (preliminary, 1 Dec): total $121.64B (+100.2% y/y, a monthly record; Reuters poll +96.8%); semiconductors $62.98B (+264.9%, record, 51.8% of exports, above September's $60.3B) on HBM and data-centre eSSD demand. The ministry's price table shows DDR5 16Gb fixed price at $51.0 in November (from $50.0 in October) while NAND 128Gb fell to $28.2 from $30.6; EDAILY (citing DRAMeXchange) calls it the first general-purpose NAND contract decline in 23 months (−8.0% m/m) and notes PC DRAM (DDR4 8Gb) rose only 1.8% to $28 (MOTIR (Korea trade ministry); Reuters via StreetInsider; EDAILY, 2026-12-01)",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "DRAM revenue ranking (TrendForce, third-party est., 1 Dec): 3Q26 global DRAM revenue rose 24.5% q/q to over $192.6B as North American CSPs placed extra RDIMM orders after concluding multi-year LTAs. Samsung $72.8B (+19.4%, share 37.8%), SK hynix ~$55.34B (+43.4%, 28.7%), Micron $39.75B (+10.4%, 20.6%, share down slightly). 4Q26 outlook: conventional DRAM contract prices +10–15% q/q and total DRAM incl. HBM +15–20%, with nearly half of procurement volume under LTA price ceilings and PC/phone makers near their limit on absorbing costs (TrendForce, 2026-12-01)",
+   "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Competitors / China supply: YMTC's third Wuhan fab starts initial operation at end-2026, and SemiAnalysis (third-party est.) sees CXMT's monthly wafer capacity rising from 350k at end-2026 to 420k at end-2027 and 500k by end-2028. EDAILY says Chinese CSPs are cutting 2027 server-memory purchases (eSSD cuts exceed North American increases) and PC/phone makers are trimming builds and memory content, raising NAND oversupply concerns for 2027 (EDAILY (citing SemiAnalysis, DRAMeXchange), 2026-12-01)",
+   "url": "https://en.edaily.co.kr/news/eda202612015688/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Competitors (1 Dec close, Seoul): KOSPI +1.21% to 5,284.58, a fourth straight gain helped by the record export data; foreigners net bought ₩925B. Samsung Electronics +0.78% to ₩193,200; SK hynix +1.86% to ₩1.26M (Yonhap, 2026-12-01)",
+   "url": "https://en.yna.co.kr/view/AEN20261201008052320",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Policy / Nvidia (largest HBM customer): Jensen Huang spent more than eight hours in a closed-door, transcribed interview with House Foreign Affairs and China Select committee leaders on 1 Dec. His statement says Nvidia complied with all export-control laws, did not sell restricted chips to customers it believed were diverting them to China, and that he did not believe Alice Huang was an intelligence asset. Public Senate Banking testimony follows on 3 Dec; Commerce Secretary Lutnick appears before the same committee on 10 Dec (AP; CNBC; CBS News, 2026-12-01)",
+   "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Product: Micron is sampling the industry's first 64GB DDR5 CSODIMM and CUDIMM client modules on its 1-gamma DRAM node, at 8,000 MT/s at launch with 8,800 and 9,200 MT/s grades planned (up to 28% faster than its 1-beta 64GB modules) and over 20% lower power, aimed at on-device AI PCs and workstations (Micron Technology (press release), 2026-12-01)",
+   "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Hyperscaler demand: at re:Invent on 1 Dec, AWS CEO Matt Garman said AWS installs an AI chip in its data centres every 14 seconds, delivers tens of thousands of servers in a typical week and plans to deploy 2 million additional Nvidia GPUs over the next two years, alongside Trainium. Amazon's 2026 cash capex guide stays ~$220B (raised partly on memory costs) (Investing.com (AWS re:Invent keynote transcript), 2026-12-01)",
+   "url": "https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-the-agentic-cloud-93CH-5059875",
+   "kind": "news"
   },
   {
    "date": "2026-11-30",
@@ -93,6 +141,12 @@
    "date": "2026-11-30",
    "headline": "Policy / Nvidia: Jensen Huang's closed-door transcribed interview on 1 Dec (9 a.m. ET) will be with the House Foreign Affairs and China Select committees only after the House Intelligence Committee was dropped; his public Senate Banking testimony is 3 Dec, and Commerce Secretary Lutnick appears before Senate Banking on 10 Dec on chip smuggling and export controls. Indirect for Micron via AI-server/HBM demand sentiment and export-control risk (CNBC; Roll Call, 2026-11-30)",
    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "kind": "news"
+  },
+  {
+   "date": "2026-11-30",
+   "headline": "Taiwan labour: the Micron Taoyuan union said on 30 Nov it will no longer press for 15% of operating profit, as pay is now anchored by the 21 Oct Taichung agreement; it will instead seek a clear, transparent bonus formula and ask that the peace-obligation, cooling-off, speech and association clauses follow Taiwan's labour laws. It submits its amended text on 2 Dec ahead of the third mediation on 4 Dec (09:00 Taiwan time) (Newtalk; Taoyuan union statement, 2026-11-30)",
+   "url": "https://newtalk.tw/news/view/2026-11-30/1074603",
    "kind": "news"
   },
   {
@@ -261,84 +315,6 @@
    "date": "2026-11-25",
    "headline": "Largest HBM customer: reinstated Nvidia CEO Jensen Huang faces a closed-door House interview (Foreign Affairs, Intelligence and China committees) on 1 Dec and public testimony at the Senate Banking Committee on export controls on 3 Dec, covering advanced-chip flows to China and the circumstances of his return (Lianhe Zaobao (agencies), 2026-11-25)",
    "url": "https://www.zaobao.com.sg/en/news/world/jensen-huang-face-congress-twice-next-week-over-chip-flows-and-reinstatement",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "SEC filing: ARS (filed 2026-11-24)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000037/0000723125-26-000037-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "SEC filing: DEFA14A (filed 2026-11-24)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000036/0000723125-26-000036-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "SEC filing: DEF 14A (filed 2026-11-24)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/0000723125-26-000034-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Proxy filed (SEC, 24 Nov): Micron's FY2026 annual meeting is set for 14 Jan 2027 (virtual, record date 18 Nov). Proposals: elect 8 directors (Linnie Haynesworth retiring), say-on-pay, add 15M shares to the ESPP and 20M shares to the 2025 Equity Incentive Plan (38.7M shares left as of 30 Oct), ratify PwC; the Board opposes two shareholder proposals (10% special-meeting right; critical-minerals just-transition report). CEO Sanjay Mehrotra's FY2026 summary compensation: $39.7M (FY2025: $30.9M) (SEC EDGAR (Micron DEF 14A, DEFA14A, ARS), 2026-11-24)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Downgrade: BNP Paribas Exane's Karl Ackerman cut Micron to Neutral from Outperform and its target to $775 from $1,700 (new Street low on TipRanks), warning that oversupply risk is mounting: he sees DRAM/NAND supply and demand approaching parity from mid-2027 (previously mid-2028), with ASP declines, citing risks to 2028 hyperscaler capacity plans, less HBM in Nvidia's Vera Rubin Ultra, falling PC/phone units and new wafer capacity. BNP's CY2028 EPS is 45% below consensus, with a trough of $86 in CY2029 (third-party est.) (Investing.com; MarketWatch; TipRanks, 2026-11-24)",
-   "url": "https://www.investing.com/news/stock-market-news/bnp-paribas-cuts-micron-rating-on-risks-to-2028-hyperscaler-capacity-plans-5048466",
-   "kind": "rating"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "MU fell 11.01% on 24 Nov to close at $629.79 (official Nasdaq close; first reported as $627.74, −11.30%) (from $707.70; ~39M shares), giving back most of Monday's 19% jump after the BNP downgrade, as the AI-chip sell-off resumed: Nvidia −5.9%, SK hynix ADR −9.9%, AMD −8.9%, SanDisk ~−14%, PHLX Semiconductor index −7.88%, Nasdaq −1.48%, S&P 500 −0.50% (Dow +0.85%); Anthropic (ANT) slipped below its $83 IPO price (Nasdaq.com historical; MarketWatch; Benzinga, 2026-11-24)",
-   "url": "https://www.marketwatch.com/story/microns-stock-falls-as-an-analyst-warns-about-a-future-supply-glut-f7fbeefb",
-   "kind": "price"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Third-party opinion (SALP Letter 5, 24 Nov): Leopold Aschenbrenner's Situational Awareness LP, after a 67% net drawdown in July, is bullish on the memory complex, arguing RL training and agentic KV caches are memory-bandwidth bound. It says memory makers trade near 1x 2027E earnings and 1x end-2027 book; it names SK hynix (~2x 2027E earnings after falling two-thirds from its peak), Kioxia (<1x 2027E) and Sandisk, and does not name Micron. For comparison, MU at $646.95 trades at ~3.70x FY27 consensus EPS of $174.66 (Nasdaq.com / Zacks, 30 Nov). SALP's figures are its own estimates (Situational Awareness LP, Letter 5 (Q3 2026), third-party opinion; via Sulat News, 2026-11-24)",
-   "url": "https://news.sulat.com/2026/11/28/situational-awareness-letter/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Spot pricing (TrendForce / DRAMeXchange, third-party, 24 Nov GMT+8): DDR5 16Gb $60.833 (+0.22%), DDR4 16Gb $78.25 (−0.32%), DDR4 8Gb $43.321 (−0.49%). Bank of America (via TechRadar, 24 Nov) puts 512Gb NAND wafer spot at $14.30 (−12% w/w, −32% q/q), expects PC/phone NAND contract −5–10% in 1Q27, and keeps DRAM contract forecasts of +8% in 4Q26 and +5% in 1Q27 (estimates) (TrendForce / DRAMeXchange; TechRadar (Bank of America est.), 2026-11-24)",
-   "url": "https://www.trendforce.com/price/dram/dram_contract",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Tariff policy: POLITICO reports USTR Jamieson Greer was set to propose new Section 301 tariff hikes on the EU, China, Mexico, Japan and 12 other partners on 24 Nov over excess manufacturing capacity; separately, President Trump said in a 23 Nov CNBC interview he expects chip imports to face 200% tariffs in two years (no implementing action published; the current Section 232 rule is 25% on certain advanced computing chips with US data-centre and other exemptions) (POLITICO; Newsmerica (CNBC interview), 2026-11-24)",
-   "url": "https://www.politico.com/news/2026/11/24/trump-tariffs-china-eu-mexico-manufacturing-01181685",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Customer read-through: Hewlett Packard Enterprise said on its Q4 FY26 call that memory, NAND and other critical components will stay supply-constrained through at least 2H 2028; component price increases were double-digit in FY26 and are expected to ease in 2027, and HPE will keep passing costs to customers while guiding lower Cloud & AI operating margins (HPE (Q4 FY26 earnings call, via The Motley Fool); The Asia Business Daily, 2026-11-24)",
-   "url": "https://view.asiae.co.kr/en/article/world-stockmarket/2026112415440187483",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "HBM capacity (third-party est.): Korean industry sources say Micron is pulling forward HBM equipment orders, mainly Hanmi TC bonders, for Singapore and Taiwan; its ~$7B Singapore HBM packaging plant (first tool-in 19 Nov) targets initial output in early 2027. Estimates put Micron's HBM wafer input at ~100k wafers/month by end-2026 (about double a year earlier, ~half of Samsung's or SK hynix's); Counterpoint puts Q2 2026 HBM share at SK hynix 50%, Samsung 33%, Micron 18% (Chosun Biz (industry sources; Counterpoint est.), 2026-11-24)",
-   "url": "https://biz.chosun.com/en/en-it/2026/11/24/QUHPICOVNRAN3APHG5LFNDOQUQ/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Competitors (24 Nov, Asia): SK hynix traded ~12% higher (₩1.217M) and Samsung Electronics ~10% higher (₩194,700) in Korean pre-market trading after Huang's return, following a 23 Nov KOSPI close of −3.31% (Samsung −3.06%, SK hynix −2.52%, both at their lowest closes since March–April); KOSPI 200 night futures rose 7.06% (Chosun Biz; Yonhap, 2026-11-24)",
-   "url": "https://biz.chosun.com/en/en-finance/2026/11/24/AQD4WTXFFBGJPA7HZVSYTJL4FU/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "Taiwan labour: the Micron Taoyuan union rejected Micron's proposal in its 21–24 Nov member vote: 1,567 of 1,852 voters (84.6%) against, 282 (15.2%) for. The union asked Micron to bring a reasonable proposal to the 26 Nov mediation meeting and opposes the peace-obligation clause; no production disruption reported (Liberty Times (Taiwan), 2026-11-24)",
-   "url": "https://news.ltn.com.tw/news/life/breakingnews/5652361",
    "kind": "news"
   }
  ]
