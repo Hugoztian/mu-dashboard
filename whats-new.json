@@ -1,21 +1,57 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-05 07:45 SGT",
- "from": "2026-11-28",
- "to": "2026-12-05",
+ "updated": "2026-12-07 07:46 SGT",
+ "from": "2026-11-30",
+ "to": "2026-12-07",
  "items": [
   {
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "headline": "Ratings (buy/hold/sell): 26/2/0 → 27/1/0 — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "rating"
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "headline": "Mean price target: $1,573.52 → $1,570.58 (-0.2%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Korea (Mon 7 Dec, pre-open): Samsung Electronics and SK hynix traded ~1–2% higher in Nextrade pre-market trading (08:05–08:24 KST) after Friday’s −6.07%/−6.28% slide, as dip buyers treated the OpenAI news as priced in; the KOSPI fell 5.01% to 5,241.55 on 4 Dec, and this week brings the FOMC and Korea’s quarterly futures/options expiry. Separately, the industry said on 7 Dec that SK hynix has brought forward the opening of the first cleanroom at its Yongin Y1 fab to February 2027 from May, with first wafer output targeted for 4Q27 and the remaining five cleanrooms built in stages through 2030 (Digital Today) — new competitor DRAM capacity that mostly lands in 2028 (News1; Newspim; Digital Today, 2026-12-07)",
+   "url": "https://www.news1.kr/finance/market-exr/6377774",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Export policy: on the Sunday shows (6 Dec) Republican and Democratic senators called for closer scrutiny of Nvidia’s China business and Commerce Secretary Lutnick’s export enforcement. Sen. Kennedy said Congress could move export-control authority from Commerce to Treasury or State if Lutnick’s answers fall short; Sen. Warren said the Banking Committee is pursuing a bipartisan bill to block advanced chip exports to China, restrict chipmaking-equipment exports and require location tracking on US-made chips; Chair Tim Scott will ask Nvidia board members to testify. Lutnick’s Senate Banking appearance is on 17 Dec (moved from 10 Dec; public hearing per The Washington Post) — the same day as Micron’s earnings. Attorney General Blanche said there is so far no evidence Nvidia or Huang committed a crime but the export probes continue (CNBC) (Reuters via Investing.com; CNBC; The Washington Post, 2026-12-06)",
+   "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "China competitor (CXMT, third-party estimates): a Morgan Stanley report says CXMT began mass production of HBM3E in November with initial yields of about 40%, above the 20–30% previously reported for Chinese HBM, and sees yields rising to 50–70% by 2Q27 (reported by Kuai Technology on 5 Dec and Commercial Times on 6 Dec). The report puts China about two years behind in HBM3E, with CXMT’s parts likely going to Chinese AI-chip customers; Samsung/SK hynix HBM3E yields are estimated at ~70–80%. Not confirmed by CXMT. Micron says it is two to three nodes ahead of Chinese rivals (Commercial Times (citing Morgan Stanley via Kuai Technology), 2026-12-06)",
+   "url": "https://www.ctee.com.tw/news/20261206700074-439901",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Taiwan labour: the Taoyuan union confirmed that its chair Lin Che-jui and secretary Chen Yen-kai will begin an indefinite hunger strike outside Taoyuan City Hall at 10:00 on Mon 7 Dec (press conference 09:30), staffed 24 hours by rotating supporters, until the city issues a certificate for the proposed Micron affiliated-companies union; the union says ~7,535 Taichung and Taoyuan staff have applied to join. The city labour bureau says it has written to the relevant ministries three times (2 Nov, 13 Nov, 3 Dec) to confirm whether Micron Taiwan’s two entities are affiliated, and has asked the health bureau to provide medical support. On pay, the union says it no longer insists on a raise but wants a clear bonus formula; Micron estimates total pay for 80%+ of staff could reach ~2.7x and says Taoyuan operations are normal. Fourth mediation 18 Dec (Marketersgo; Mirror Media; Taoyuan Industrial Union statement, 2026-12-06)",
+   "url": "https://www.mnews.tw/story/mm-20261205-236pol-194620",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "DRAM spot, week to 4 Dec (third-party weekly averages of DRAMeXchange sessions): DDR5 16Gb chips $59.02 (−2.8% w/w, −3.3% over four weeks; week-low daily print $57.94), DDR4 $43.41 (−3.7% w/w, seventh straight weekly fall, −16.2% over 12 weeks), DDR5 16GB UDIMM modules flat at $244.33; DDRWatcher keeps the market in a ‘correction’ regime for a fourth week, with no new contract reset visible. Spot covers a small share of volume; contract prices (most of Micron’s sales) were still rising in November (DDRWatcher (DRAMeXchange session averages, third-party); MoneyLand, 2026-12-06)",
+   "url": "https://ddrwatcher.com/briefs/week-2026-49",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Product mix: widely reported over the weekend (Tom’s Hardware 5 Dec, Seoul Economic Daily 6 Dec), CEO Mehrotra said at the UBS conference (1 Dec) that Micron is “pretty much out of mobile NAND”, after de-emphasising it last year; NAND output now goes mainly to data-centre SSDs (nearly $10B of FQ4 FY26 NAND revenue of $14.1B, per TIKR), while Micron keeps supplying LPDDR5X and LPDDR6 DRAM to phone makers. Freed-up mobile NAND supply is expected to be absorbed by YMTC, Samsung and SK hynix. Restates earlier comments; no new company announcement (Tom’s Hardware; TrendForce; Seoul Economic Daily, 2026-12-05)",
+   "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+   "kind": "news"
   },
   {
    "date": "2026-12-04",
@@ -97,7 +133,7 @@
   },
   {
    "date": "2026-12-03",
-   "headline": "Export policy: Nvidia CEO Jensen Huang testified publicly to the Senate Banking Committee on export controls (3 Dec). He said Nvidia has not sold restricted chips to any customer it believed was diverting them to China, said leakage happens further down the supply chain, and announced a Chief Compliance Officer, a VP of Global Intelligence, a board export-control committee and ‘Fleet Intelligence’ anti-smuggling technology. Senators from both parties pressed him on Megaspeed and his disclosures. No new export rule was announced; Lutnick testifies on 10 Dec. Indirect for Micron via HBM demand from Nvidia (US Senate Banking Committee; NBC News; Reuters, 2026-12-03)",
+   "headline": "Export policy: Nvidia CEO Jensen Huang testified publicly to the Senate Banking Committee on export controls (3 Dec). He said Nvidia has not sold restricted chips to any customer it believed was diverting them to China, said leakage happens further down the supply chain, and announced a Chief Compliance Officer, a VP of Global Intelligence, a board export-control committee and ‘Fleet Intelligence’ anti-smuggling technology. Senators from both parties pressed him on Megaspeed and his disclosures. No new export rule was announced; Lutnick testifies on 17 Dec (moved from 10 Dec). Indirect for Micron via HBM demand from Nvidia (US Senate Banking Committee; NBC News; Reuters, 2026-12-03)",
    "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
    "kind": "news"
   },
@@ -145,7 +181,7 @@
   },
   {
    "date": "2026-12-02",
-   "headline": "Export policy: the US Justice Department has subpoenaed Nvidia for help in criminal chip-smuggling investigations (alleged diversion of Super Micro products; a probe of Singapore cloud firm Megaspeed). Nvidia is a witness, not a target; Attorney General Blanche called it cooperative on 2 Dec. Rep. Meeks said Huang acknowledged under oath on 1 Dec that some Nvidia chips were diverted to China. The White House said Commerce Secretary Lutnick agreed to testify to Senate Banking (10 Dec); Huang testifies there on 3 Dec. Indirect for Micron via HBM attach to Nvidia accelerators (Reuters (via Investing.com), 2026-12-02)",
+   "headline": "Export policy: the US Justice Department has subpoenaed Nvidia for help in criminal chip-smuggling investigations (alleged diversion of Super Micro products; a probe of Singapore cloud firm Megaspeed). Nvidia is a witness, not a target; Attorney General Blanche called it cooperative on 2 Dec. Rep. Meeks said Huang acknowledged under oath on 1 Dec that some Nvidia chips were diverted to China. The White House said Commerce Secretary Lutnick agreed to testify to Senate Banking (since moved to 17 Dec); Huang testifies there on 3 Dec. Indirect for Micron via HBM attach to Nvidia accelerators (Reuters (via Investing.com), 2026-12-02)",
    "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-source-says-5060216",
    "kind": "news"
   },
@@ -301,7 +337,7 @@
   },
   {
    "date": "2026-11-30",
-   "headline": "Policy / Nvidia: Jensen Huang's closed-door transcribed interview on 1 Dec (9 a.m. ET) will be with the House Foreign Affairs and China Select committees only after the House Intelligence Committee was dropped; his public Senate Banking testimony is 3 Dec, and Commerce Secretary Lutnick appears before Senate Banking on 10 Dec on chip smuggling and export controls. Indirect for Micron via AI-server/HBM demand sentiment and export-control risk (CNBC; Roll Call, 2026-11-30)",
+   "headline": "Policy / Nvidia: Jensen Huang's closed-door transcribed interview on 1 Dec (9 a.m. ET) will be with the House Foreign Affairs and China Select committees only after the House Intelligence Committee was dropped; his public Senate Banking testimony is 3 Dec, and Commerce Secretary Lutnick appears before Senate Banking (since moved from 10 Dec to 17 Dec) on chip smuggling and export controls. Indirect for Micron via AI-server/HBM demand sentiment and export-control risk (CNBC; Roll Call, 2026-11-30)",
    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
    "kind": "news"
   },
@@ -309,24 +345,6 @@
    "date": "2026-11-30",
    "headline": "Taiwan labour: the Micron Taoyuan union said on 30 Nov it will no longer press for 15% of operating profit, as pay is now anchored by the 21 Oct Taichung agreement; it will instead seek a clear, transparent bonus formula and ask that the peace-obligation, cooling-off, speech and association clauses follow Taiwan's labour laws. It submits its amended text on 2 Dec ahead of the third mediation on 4 Dec (09:00 Taiwan time) (Newtalk; Taoyuan union statement, 2026-11-30)",
    "url": "https://newtalk.tw/news/view/2026-11-30/1074603",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-29",
-   "headline": "Export policy: Indonesia will seek clarification from Washington on the 19 Nov BIS licence rule after Nvidia told partners to suspend AI server deliveries to Indonesia, Malaysia, Singapore and Thailand. Dell and Super Micro have told buyers in the four countries that Nvidia-based orders are held at factories (FT); regional cloud providers have a 90-day deadline to obtain licences. Indirect for Micron via HBM/server DRAM demand in Southeast Asian data centres; Nvidia has not publicly confirmed a resumption date (ASEAN Coverage (citing CNBC Indonesia, FT), 2026-11-29)",
-   "url": "https://tech.aseancoverage.com/news/indonesia-plans-us-talks-after-nvidia-orders-ai-server-shipment-freeze/n7348",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Pricing vs shares: DRAMeXchange DDR5 16Gb spot was $60.8 on 26 Nov, +126.9% y/y and ~32% above June, while Samsung and SK hynix shares are down 52.7% and 63.9% from June peaks. DDR5 16Gb contract rose from $8.7 (Oct 2025) to $50 (end-Oct 2026). Korea's DRAM export unit price hit $79,901/kg in October (3.9x y/y). Spot momentum is fading: DDR4 spot has declined and DDR5 spot has been largely flat in November (MoneyToday (citing DRAMeXchange, Korea Customs Service), 2026-11-28)",
-   "url": "https://www.mt.co.kr/en/industry/2026/11/28/2026112716110753675",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "HBM customers: Google is pursuing direct purchases of HBM for its in-house TPUs instead of going through Broadcom, working with MediaTek on its next-generation TPU (DigiTimes report). Counterpoint estimates Broadcom's model adds a 15–20% intermediary margin to HBM costs and sees AI-ASIC HBM bit demand rising 35-fold from 2024 to 2028 (third-party est.); Korean suppliers see more direct customer access but also more buyer pricing power (The Asia Business Daily (citing DigiTimes, Counterpoint), 2026-11-28)",
-   "url": "https://view.asiae.co.kr/en/article/2026112711273967405",
    "kind": "news"
   }
  ]
