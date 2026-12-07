@@ -1,21 +1,75 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-07 07:46 SGT",
- "from": "2026-11-30",
- "to": "2026-12-07",
+ "updated": "2026-12-08 07:37 SGT",
+ "from": "2026-12-01",
+ "to": "2026-12-08",
  "items": [
   {
-   "date": "2026-12-07",
-   "headline": "Ratings (buy/hold/sell): 26/2/0 → 27/1/0 — Nasdaq.com / Zacks",
+   "date": "2026-12-08",
+   "headline": "Mean price target: $1,573.52 → $1,538.27 (-2.2%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
-   "kind": "rating"
+   "kind": "estimate"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Low price target: $775.00 → $760.00 (-1.9%) — Nasdaq.com / Zacks",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
+   "kind": "estimate"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Korea (Tue 8 Dec, pre-open): Samsung Electronics traded ~−1.6% to −1.7% and SK hynix ~−2.4% in Nextrade pre-market trading around 08:05 KST, after the Bernstein call and the US chip selloff. On 7 Dec Samsung closed −1.75% at ₩185,500 and SK hynix −1.52% at ₩1,234,000 (second straight decline, foreign net selling); the KOSPI fell 0.34% to 5,223.94 (Newsis via Financial News; Aju Business Daily; Yonhap, 2026-12-08)",
+   "url": "https://www.fnnews.com/news/202612080813516651",
+   "kind": "news"
   },
   {
    "date": "2026-12-07",
-   "headline": "Mean price target: $1,573.52 → $1,570.58 (-0.2%) — Nasdaq.com / Zacks",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
-   "kind": "estimate"
+   "headline": "Analyst: Bernstein (Mark Li) downgraded Micron to Market Perform from Outperform and cut its target 42% to $760 from $1,300. He expects NAND prices to peak within ~6 months and DRAM within ~12 months, then “normalize” in CY2028. Reasons: Chinese cloud providers cutting demand for weeks under tighter export controls, softer spot prices over 2–3 months, and conventional DRAM trending worse than HBM into 2027, which turns Micron’s heavier conventional-DRAM exposure into a disadvantage. Bernstein moved to a total-return framework: −7% to +5% over 1–2 years for Micron, −15% for Kioxia. It kept Outperform on Samsung and SK hynix but cut their targets to ₩230,000 (from ₩440,000) and ₩1.6M (from ₩2.7M). The new $760 is now the low end of the Zacks target range (CNBC; Investing.com; Yonhap, 2026-12-07)",
+   "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+   "kind": "target"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Analyst: Mizuho kept Outperform but cut its target to $1,100 from $1,400 on AI-wide multiple compression. It expects an in-line November quarter and a February-quarter revenue guide of ~$70B vs ~$66.9B Street (est.), a 1 Jan HBM3E/HBM4 price reset of +50–100% y/y, HBM TAM up >3x in 2027 to ~$201B, DRAM contract prices +5% q/q in each of 1Q27 and 2Q27, and NAND −2% and −5% (Mizuho estimates) (Investing.com; TradingView, 2026-12-07)",
+   "url": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-micron-stock-price-target-to-1100-from-1400-on-multiple-compression-93CH-5070500",
+   "kind": "target"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "MU closed $678.12 on 2026-12-07, -1.8% vs $690.46 on 2026-11-30 (Nasdaq.com official closes)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Price (Mon 7 Dec): MU fell 6.73% (−$48.96) to $678.12 at the official close, from $727.08 on 4 Dec, after opening at $682.13 and trading as low as ~$660.83 (−9.1%) in the first hour; after hours $673.55 (6:34 pm ET, Nasdaq.com). Driver: Bernstein downgrade on a memory-price peak (below), plus Nvidia −5.7% on its late 10-Q. SanDisk −11.4%, Western Digital −5.3%, SK hynix ADR −5.8%, Roundhill Memory ETF −6.2%, PHLX Semiconductor −4.0%, Nasdaq Composite −1.5% (Yonhap) (Motley Fool; Nasdaq.com; Yonhap, 2026-12-07)",
+   "url": "https://www.fool.com/investing/2026/12/07/here-is-why-micron-stock-fell-today/",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Analyst (7 Dec): Morningstar now sees the DRAM cycle turning in 1H28 (was 2H28) and NAND in 2H27 (was 1H28). It now forecasts PC and smartphone units −14% in 2026 and −11% to −13% in 2027 (estimates), and cut its 2028–31 HBM bit-demand forecasts by 2–20% on neocloud strain and slower hyperscaler spending. Fair values trimmed: SK hynix ₩1.7M, Samsung ₩270,000, Kioxia ¥12,000, Nanya NT$360, CXMT CNY 21; it calls CXMT overvalued (Morningstar, 2026-12-07)",
+   "url": "https://www.morningstar.com/stocks/we-trim-memory-chip-stock-valuations-ai-investment-risks-mount",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Taiwan labour (7 Dec): Taoyuan union chair Lin Che-jui and secretary Chen Yen-kai began an indefinite hunger strike in tents outside Taoyuan City Hall at 10:00, with other officers rotating 24 hours a day. They demand a certificate for the “Taiwan Micron affiliated-companies union”, filed 27 Oct (41 days ago); the union says 6,000+ Taichung staff want to join. The city labour bureau says the delay is not deliberate: Micron Memory, Micron Wafer and the Taiwan branch have offshore (US) parent links, so it has asked the Ministry of Economic Affairs three times and is waiting for a reply. The city has arranged health checks, and police came to discuss the unpermitted tents. No production impact has been reported (PTS; United Daily News; Commercial Times, 2026-12-07)",
+   "url": "https://news.pts.org.tw/article/838906",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "China policy (7 Dec): China’s October draft revision of its export-restricted technology catalogue would cover 3D NAND design tech with ≥8 Gb/mm² density, ≥1.5 Gbps I/O or wafer bonding. That could require Beijing’s approval for YMTC to license Xtacking-related patents to Samsung (400-layer class) and SK hynix (V10, 375 layers, eSSD mass production 1H27). Consultation closed 15 Nov; the catalogue is not yet final, and it is unclear whether existing deals are covered (TrendForce (Economy Tribune; Nikkei), 2026-12-07)",
+   "url": "https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Spot prices (7 Dec): DRAMeXchange DDR5 16Gb session average $57.10 (−1.27%, a 52-week low by this series), DDR4 16Gb $73.25 (−0.34%), DDR4 8Gb $41.018 (−0.22%). TrendForce says the market is mostly wait-and-see, with sporadic DDR5/DDR4 inquiries. DDRWatcher (week 50 to date): DDR5 chip spot averaged $57.12, −3.2% w/w and −5.1% over four weeks, a fifth week of correction (estimates) (TrendForce/DRAMeXchange; DDRWatcher, 2026-12-07)",
+   "url": "https://www.trendforce.com/price/dram/dram_spot",
+   "kind": "news"
   },
   {
    "date": "2026-12-07",
@@ -52,12 +106,6 @@
    "headline": "Product mix: widely reported over the weekend (Tom’s Hardware 5 Dec, Seoul Economic Daily 6 Dec), CEO Mehrotra said at the UBS conference (1 Dec) that Micron is “pretty much out of mobile NAND”, after de-emphasising it last year; NAND output now goes mainly to data-centre SSDs (nearly $10B of FQ4 FY26 NAND revenue of $14.1B, per TIKR), while Micron keeps supplying LPDDR5X and LPDDR6 DRAM to phone makers. Freed-up mobile NAND supply is expected to be absorbed by YMTC, Samsung and SK hynix. Restates earlier comments; no new company announcement (Tom’s Hardware; TrendForce; Seoul Economic Daily, 2026-12-05)",
    "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
    "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "MU closed $727.08 on 2026-12-04, +12.4% vs $646.95 on 2026-11-27 (Nasdaq.com official closes)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
   },
   {
    "date": "2026-12-04",
@@ -291,60 +339,6 @@
    "date": "2026-12-01",
    "headline": "Hyperscaler demand: at re:Invent on 1 Dec, AWS CEO Matt Garman said AWS installs an AI chip in its data centres every 14 seconds, delivers tens of thousands of servers in a typical week and plans to deploy 2 million additional Nvidia GPUs over the next two years, alongside Trainium. Amazon's 2026 cash capex guide stays ~$220B (raised partly on memory costs) (Investing.com (AWS re:Invent keynote transcript), 2026-12-01)",
    "url": "https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-the-agentic-cloud-93CH-5059875",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "MU +6.73% to $690.46 on Mon 30 Nov (from $646.95; day range $669.84–$703.49, ~41M shares; after hours ~$694.50), a second straight gain after the 27 Nov +7.60% half-day; still -22% for November (MarketWatch). SOX +2.74%, Nasdaq +1.5%, SK hynix ADR +6.66%, SanDisk +5.2% (Hankyung). Investing.com ties the move to the KB Securities note (HBM 22%→32% of big-three DRAM wafer input in 2027, est.) and Nvidia's $390B supply commitments. At $690.46 MU trades at ~3.95x FY27 consensus EPS of $174.66 (Nasdaq.com / Zacks). Buyback window opens 9 Dec; FQ1 FY27 results 17 Dec (Nasdaq.com; MarketWatch; Hankyung; Investing.com, 2026-11-30)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Analyst note (KB Securities, third-party opinion, 30 Nov): KB's research head Kim Dong-won argues the 2028–29 memory oversupply case needs several uncertain assumptions at once (slower AI investment, slower demand growth, new lines fully running from 2028). KB estimates HBM's share of DRAM wafer input at the three big makers rises from 22% in 2026 to 32% in 2027 (est.), limiting conventional DRAM supply, and notes customers are paying prepayments and signing LTAs to lock in 2028–29 volumes. Top picks: Samsung and SK hynix (Micron not rated in the article) (Hankyung (KB Securities), 2026-11-30)",
-   "url": "https://www.hankyung.com/article/2026113077396",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Market size (Omdia, third-party est., 29 Nov): the 2026 memory market is projected at ~$970B, 4.2x 2025's $230B; 3Q26 DRAM revenue $184.6B (+345% y/y) and NAND $114.6B (+516% y/y). NAND outlook diverges from DRAM: TrendForce sees NAND contract prices down up to 5% q/q in 1Q27 as PC/phone makers cut storage content and makers add capacity. Counterpoint puts YMTC's 2Q26 NAND share at 14% (from 9%) vs Samsung 28% and SK hynix 19% (est.); Samsung plans to present 500-layer-class NAND research at ISSCC in Feb 2027 (The Kukmin Daily (citing Omdia, TrendForce, Counterpoint), 2026-11-30)",
-   "url": "https://www.kmib.co.kr/en/article/20261129501542",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Exec comment (Micron Memory Japan president Kota Nosaka, Nikkei interview): customers are currently receiving only about 50% of the DRAM volumes they request, and DRAM supply will be even tighter in 2027 and 2028 than in 2026 on AI demand. Micron plans to move equipment into its new Hiroshima fab in 2H 2028, with capacity ramping in phases. Consistent with Mehrotra's 18 Nov comment that ~75% of 2027 supply is sold (DigiTimes (citing Nikkei); EconoTimes, 2026-11-30)",
-   "url": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Pricing (TrendForce November contract reports, 30 Nov): PC DRAM contract prices edged up in November but momentum is fading as PC OEMs face weak shipments and rising inventory, cut 2027 orders and shift to downgraded chips; consumer (specialty) DRAM contract prices were flat across the board in November, citing cooling end demand, a more cautious US data-centre policy and Nvidia's reduced circular financing. DRAMeXchange DDR5 16Gb spot averaged $60.00 on 30 Nov (-0.55% d/d); DDR4 16Gb $76.125 (-0.65%) (TrendForce / DRAMeXchange, 2026-11-30)",
-   "url": "https://www.trendforce.com/research-tags/contract-price",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Competitors / LTAs: Samsung aims for long-term agreements covering 70% of its capacity by 2030 and SK hynix plans to sell more than half of 2027–28 output under LTAs as NAND prices are expected to fall and DRAM increases slow. Chinese CSPs are scaling back 2027 enterprise-SSD purchases (cuts exceed added North American orders); TrendForce sees 2027 NAND bit supply up to +30% and 1Q27 NAND contract prices down up to 5% q/q (est.). Goldman (22 Nov, est.) calculates DRAM prices would need to be 32–54% below its forecasts for LTA customers to gain from terminating. Korean brokers (Daol, BNK) trimmed 2027 operating-profit estimates for Samsung/SK hynix in late November (BusinessKorea) (Korea JoongAng Daily; BusinessKorea, 2026-11-30)",
-   "url": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-bet-on-longterm-contracts-to-weather-expected-chip-demand-slowdown/12995887",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Taiwan labour: DigiTimes (30 Nov) reports the Taoyuan labour dispute is intensifying and raising questions over the site's long-term future, while Micron's Tongluo facility ramps up. Schedule unchanged per the Taoyuan Labor Department: the union submits its own proposal on 2 Dec and a third mediation session is set for 9 a.m. on 4 Dec; Micron agreed to share reward-plan materials under confidentiality. No settlement or company decision on Fab 11E announced (DigiTimes; Taoyuan e-News, 2026-11-30)",
-   "url": "https://www.digitimes.com/news/a20261130PD201/micron-labor-fab-taiwan-manufacturing.html",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Policy / Nvidia: Jensen Huang's closed-door transcribed interview on 1 Dec (9 a.m. ET) will be with the House Foreign Affairs and China Select committees only after the House Intelligence Committee was dropped; his public Senate Banking testimony is 3 Dec, and Commerce Secretary Lutnick appears before Senate Banking (since moved from 10 Dec to 17 Dec) on chip smuggling and export controls. Indirect for Micron via AI-server/HBM demand sentiment and export-control risk (CNBC; Roll Call, 2026-11-30)",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-   "kind": "news"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Taiwan labour: the Micron Taoyuan union said on 30 Nov it will no longer press for 15% of operating profit, as pay is now anchored by the 21 Oct Taichung agreement; it will instead seek a clear, transparent bonus formula and ask that the peace-obligation, cooling-off, speech and association clauses follow Taiwan's labour laws. It submits its amended text on 2 Dec ahead of the third mediation on 4 Dec (09:00 Taiwan time) (Newtalk; Taoyuan union statement, 2026-11-30)",
-   "url": "https://newtalk.tw/news/view/2026-11-30/1074603",
    "kind": "news"
   }
  ]
