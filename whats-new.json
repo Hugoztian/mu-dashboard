@@ -1,21 +1,87 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-09 07:45 SGT",
- "from": "2026-12-02",
- "to": "2026-12-09",
+ "updated": "2026-12-10 07:41 SGT",
+ "from": "2026-12-03",
+ "to": "2026-12-10",
  "items": [
   {
-   "date": "2026-12-09",
-   "headline": "Mean price target: $1,576.35 → $1,519.04 (-3.6%) — Nasdaq.com / Zacks",
+   "date": "2026-12-10",
+   "headline": "Mean price target: $1,576.35 → $1,499.81 (-4.9%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "headline": "Low price target: $775.00 → $760.00 (-1.9%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Korea (Thu 10 Dec, pre-open): Samsung Electronics traded +3.78% (₩189,300) and SK hynix +5.04% (₩1,291,000) in Nextrade pre-market trading at 08:09 KST, after Micron's 11% jump and a ~3.3% rise in the PHLX Semiconductor index overnight; on 9 Dec the two had closed −2.46% and −3.23%. SK hynix ADR +4.73% in the US. Analysts flag options-expiry volatility and US November CPI ahead (News1 via Financial News; Newsis, 2026-12-10)",
+   "url": "https://www.fnnews.com/news/202612100815220544",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Analyst: RBC Capital (Srini Pajjuri) kept Outperform but cut its target to $1,000 from $1,500 on sector multiple contraction. RBC says the DRAM upcycle is in its 15th quarter (typical cycle 8–9) with a credible path to another 4–5 quarters of strength and limited oversupply risk given AI demand, a rising HBM mix and diminishing node-migration gains; NAND (~26% of sales) concerns are in its model, with FY28 EPS ~11% below consensus. At ~3.6x FY28E it says the stock 'barely' credits supply agreements and floor pricing (Investing.com; StreetInsider; TradingView, 2026-12-09)",
+   "url": "https://www.investing.com/news/analyst-ratings/micron-stock-price-target-cut-to-1000-from-1500-by-rbc-capital-93CH-5076688",
+   "kind": "target"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "MU closed $739.08 on 2026-12-09, +2.7% vs $719.51 on 2026-12-02 (Nasdaq.com official closes)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Price (Wed 9 Dec): MU jumped 11.11% (+$73.93) to $739.08, from $665.15, its best day since 23 Nov, on ~50M shares (day range ~$664–$740) and led S&P 500 gainers; after hours ~$741.5 (+0.3%, Nasdaq.com). Driver: the end of the CHIPS Act buyback restriction (below). PHLX Semiconductor +3.29%, Nvidia +2.28%, SanDisk +4.26%, Western Digital +5.56%; S&P 500 flat, Nasdaq Composite +0.16% (Motley Fool; Investing.com; Nasdaq.com, 2026-12-09)",
+   "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-just-jumped/",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Buybacks: the two-year restriction on large repurchases tied to Micron's ~$6.2B CHIPS Act award expired on 9 Dec, freeing the $35.16B authorisation the board expanded in October; CFO Murphy had said Micron would 'initiate stronger capital return from December 9'. Micron bought back ~$650M in FY26 and holds ~$73B in cash and investments (Motley Fool). Melius Research estimates Micron could repurchase as much as $130B within a year (third-party estimate). No 8-K or repurchase announcement from Micron (Investing.com; Motley Fool, 2026-12-09)",
+   "url": "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Macro: the FOMC raised the federal funds target range by 25 bp to 4.00–4.25% on 9 Dec, citing elevated inflation, and its projections point to more hikes in 2027 (median year-end 2027 ~4.6%, per Schwab). Chip stocks still closed higher as Treasury yields and the dollar fell after Chair Kevin Warsh's press conference (Federal Reserve; CBS News; Charles Schwab, 2026-12-09)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Customer (Nvidia): Nvidia filed its delayed fiscal 3Q 10-Q on 9 Dec (quarter to 25 Oct: revenue $115.8B, data centre $107.6B). It discloses that the SEC, DOJ and Commerce Department are investigating matters including 'matters related to Megaspeed', export-control compliance and CEO Huang's relationships, and adds risk language on the sustainability of AI infrastructure spending. Separate 8-K: Huang takes a $1 salary. Shares +2.28%, ~+1% after hours (CNBC; SEC EDGAR, 2026-12-09)",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "AI demand (Broadcom, 9 Dec after the close): fiscal 4Q26 revenue $35.4B with AI semiconductor revenue $22.3B (+245% y/y); it guides fiscal 1Q27 AI revenue to $26.0B and raised fiscal 2027 AI revenue guidance to $125B from $115B (search summaries of the release/call; custom AI accelerators are large HBM consumers) (Broadcom; CNBC, 2026-12-09)",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Spot pricing (TrendForce weekly, 9 Dec): DRAM spot declines accelerated, with DDR5 showing minor corrections and steeper falls in reballed chips, DDR4 and RDIMMs; DDR4 1Gx8 3200 averaged $40.80 (−1.85% w/w). 512Gb TLC NAND wafer spot plunged 20.46% in the week to $10.069 as traders, module houses and distributors liquidate excess inventory; TrendForce sees no near-term stabilisation. Spot is a small, consumer-led market; Micron's sales are mostly contract (TrendForce, 2026-12-09)",
+   "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "DRAM spot (DRAMeXchange session averages, 9 Dec): DDR5 16Gb $56.167 (−0.59%), DDR4 16Gb $72.125 (−1.20%), DDR4 8Gb $40.696 (−0.27%) (DRAMeXchange (TrendForce) spot, 2026-12-09)",
+   "url": "https://www.trendforce.com/price/dram/dram_spot",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Taiwan labour (9 Dec): the Taoyuan union hunger strike reached its third day (55+ hours). On the 7–8 Dec director/chair changes at Micron Technology Taiwan and Micron Memory Taiwan, Micron said they reflect a global organisational adjustment and the promotion of Lu Dong-hui to global senior vice president (China Times). Taoyuan's labour bureau has asked the Ministry of Economic Affairs to rule on affiliated-company status; the ministry says Micron should explain. Fourth mediation 18 Dec (PTS; China Times; Mirror Media, 2026-12-09)",
+   "url": "https://news.pts.org.tw/article/839259",
+   "kind": "news"
   },
   {
    "date": "2026-12-09",
@@ -28,12 +94,6 @@
    "headline": "Analyst: Stifel (Brian Chin) kept Buy but cut its target to $1,000 from $1,500 (~5x its CY2027 EPS estimate), citing NAND spot pressure and softer mobile and China-cloud demand that could push NAND contract prices to moderate or fall next year; it still sees DRAM undersupplied into 2027, notes Micron's DRAM:NAND sales ratio of ~3:1, 3–5-year customer agreements and >2/3 of NAND sales in enterprise SSD, and left near-term estimates unchanged. Benzinga consensus target now $1,442.78 (Investing.com; Benzinga; GuruFocus, 2026-12-08)",
    "url": "https://www.investing.com/news/analyst-ratings/stifel-cuts-micron-stock-price-target-to-1000-on-nand-pressure-93CH-5072951",
    "kind": "target"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "MU closed $665.15 on 2026-12-08, -9.1% vs $731.58 on 2026-12-01 (Nasdaq.com official closes)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
   },
   {
    "date": "2026-12-08",
@@ -279,72 +339,6 @@
    "date": "2026-12-03",
    "headline": "Fabs (Micron statement, 3 Dec): Singapore HBM advanced-packaging facility (~$7B through the decade; first outside Taiwan) is on track for initial output in early calendar 2027; the new double-storey NAND wafer fab (~$24B over ten years, groundbreaking Jan 2026) is expected to start operating in 2H calendar 2028 (The Edge Malaysia (Micron statement), 2026-12-03)",
    "url": "https://theedgemalaysia.com/node/824886",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "MU −1.65% to $719.51 on Wed 2 Dec (from $731.58; day range $712.93–$759.72, ~32.6M shares; after hours $712.50, −0.97%, 6:43 pm ET per Nasdaq.com), giving back part of the 1 Dec rally as chip stocks fell on reports that the DOJ subpoenaed Nvidia in China chip-smuggling probes and that Chinese platforms are moving 2027 Nvidia budgets to domestic chips. SanDisk −4.05%, Nvidia −3.00%. Not a ≥5% move (Nasdaq.com; Benzinga; 24/7 Wall St., 2026-12-02)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "China competitor (CXMT): CXMT has reportedly started mass production of 32Gb DDR5 on its fifth-generation 1b-class process (up from 24Gb, whose yield is reported at ~90%), aimed at AI data-centre servers in China; TrendForce says CXMT is shifting output to server DRAM, and Counterpoint puts its 3Q26 DRAM share at 9% (No. 4), nearly double a year earlier (third-party estimates) (BusinessKorea (citing Kuai Technology, Counterpoint), 2026-12-02)",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282760",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Export policy: the US Justice Department has subpoenaed Nvidia for help in criminal chip-smuggling investigations (alleged diversion of Super Micro products; a probe of Singapore cloud firm Megaspeed). Nvidia is a witness, not a target; Attorney General Blanche called it cooperative on 2 Dec. Rep. Meeks said Huang acknowledged under oath on 1 Dec that some Nvidia chips were diverted to China. The White House said Commerce Secretary Lutnick agreed to testify to Senate Banking (since moved to 17 Dec); Huang testifies there on 3 Dec. Indirect for Micron via HBM attach to Nvidia accelerators (Reuters (via Investing.com), 2026-12-02)",
-   "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-source-says-5060216",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "China demand: Tencent, Alibaba and ByteDance are redirecting part of their 2027 Nvidia chip and compute-rental budgets to domestic suppliers after the November US overseas-compute curbs (Reuters, 4 sources). Tencent may shift up to half of a planned ≥¥30B Nvidia budget (Huawei, Enflame); Alibaba to T-Head; ByteDance to its own chips plus Huawei/Cambricon. Total Chinese cloud AI capex is expected to slow and Tencent's 2027 spending may fall. Indirect negative for HBM demand tied to China-bound Nvidia systems (Reuters (via Investing.com); TrendForce, 2026-12-02)",
-   "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Exec comments (UBS conference, 1 Dec, per TrendForce 2 Dec): Mehrotra agreed Micron leads Chinese rivals by about two to three DRAM nodes (analyst framing) and said lack of EUV limits Chinese DRAM cell design, yield and reliability. CFO Murphy said construction was ~one-third of capex in FY26 and will approach half in FY27 (FY27 Street capex mid-$50Bs vs ~$30B FY26). Timeline: ID1 and Tongluo online mid-2027, Japan and ID2 mid-2028, Singapore NAND fab wafers 2H28 (TrendForce (citing Investing.com and Stock Analysis transcripts), 2026-12-02)",
-   "url": "https://www.trendforce.com/news/2026/12/02/news-micron-claims-2-3-node-dram-and-nand-lead-over-chinese-rivals-construction-to-near-half-of-fy27-capex/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Analyst note (KB Securities, third-party opinion, 2 Dec, 'The End of the Correction, the Start of the Upcycle'): KB estimates major US cloud companies hold only ~10 days of AI memory inventory (est.) and says HBM4/HBM4E demand is more than double initial expectations; November Korean DRAM export prices rose 22% m/m, NAND 9%, MCP (incl. HBM) 8%. 'Spot prices are correcting, contract prices remain firmly strong'; KB expects DRAM shortages and price rises through 2027 and an upcycle through 2028 (top picks Samsung, SK hynix) (Maeil Business Newspaper (KB Securities), 2026-12-02)",
-   "url": "https://www.mk.co.kr/en/stock/12223599",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Spot pricing (TrendForce weekly, third-party, 2 Dec): DRAM spot stays in a broad downtrend as OEMs and module houses run year-end inventory audits; some suppliers quietly offered price concessions without reviving demand. Mainstream DDR4 1Gx8 3200 averaged $42.06 (1 Dec), −2.66% w/w; 512Gb TLC NAND wafer spot −8.18% w/w on a weak 1Q27 demand outlook. DRAMeXchange DDR5 16Gb spot $59.00 on 2 Dec (from ~$59.43 on 1 Dec). Spot weakness is consumer/PC-led; TrendForce still sees 4Q26 conventional DRAM contract +10–15% q/q (est.) (TrendForce, 2026-12-02)",
-   "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Competitor (SanDisk at UBS, 2 Dec): data centre is now ~half of the NAND market and could reach ~60% in 1–2 years; SanDisk's long-term agreements with three US hyperscalers cover ~50% of FY27 output, rising to ~two-thirds next year, with price floors supporting ~80% gross margin and third-party financial guarantees. CEO Goeckeler said spot pricing is no longer a useful guide for enterprise SSD demand; consumer PC/phone units are down y/y (Investing.com (SanDisk UBS conference transcript), 2026-12-02)",
-   "url": "https://www.investing.com/news/transcripts/sandisk-at-ubs-tech-conference-ai-demand-reshapes-nand-market-93CH-5062239",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Largest HBM customer: Nvidia CFO Kress said at UBS (1 Dec) that Nvidia plans wafer, packaging and memory volumes around its new systems and can commit some supply chains up to five years out; its supply/procurement commitments rose ~40% from $279B (2Q) to $390B (3Q), driven by multi-year memory supply. Kress kept the forecast of 75% revenue growth next fiscal year, saying AI demand still exceeds supply despite export curbs (BusinessKorea, 2026-12-02)",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282754",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "China competitor (CXMT): first quarterly results since its July IPO — 3Q26 revenue ¥118.71B (~$17.8B), +613% y/y and +19.3% q/q; net profit ¥54.4B (~$8.2B); gross margin 89.5%. Reported HBM3E yields of 20–30% vs ~70% at SK hynix (third-party est.), plans that could double capacity to ~600k wafers/month, and preparation to enter NAND. Shares are ~32% below their August peak (StorageNewsletter, 2026-12-02)",
-   "url": "https://www.storagenewsletter.com/2026/12/02/cxmt-fiscal-3q26-financial-results/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "Analyst note (KB Securities, third-party opinion, 2 Dec): KB sees no sign of major customers cutting AI data-centre spending or memory demand after the US midterms; memory inventory is at a record low of under 10 days and fulfilment rates are only 50–60% for DRAM and 60–70% for NAND (est.). KB caps 2027 DRAM industry bit-shipment growth at ~20% vs ~26% demand growth (est.) and says Samsung has completed 2027 HBM4 price talks with prices up ~150% (report); Samsung has LTAs with 10 major customers, aiming to cover 70% of capacity (The Asia Business Daily (KB Securities), 2026-12-02)",
-   "url": "https://view.asiae.co.kr/en/article/stock-disclosure/2026120116123322315",
    "kind": "news"
   }
  ]
