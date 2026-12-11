@@ -1,27 +1,81 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-11 07:46 SGT",
- "from": "2026-12-04",
- "to": "2026-12-11",
+ "updated": "2026-12-12 07:44 SGT",
+ "from": "2026-12-05",
+ "to": "2026-12-12",
  "items": [
   {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
+   "headline": "Ratings (buy/hold/sell): 27/1/0 → 26/2/0 — Nasdaq.com / Zacks",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
+   "kind": "rating"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "FQ1 FY27 consensus EPS: $37.95 → $38.01 (+0.2%) — Nasdaq.com / Zacks",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
+   "kind": "estimate"
+  },
+  {
+   "date": "2026-12-12",
    "headline": "FY28 consensus EPS: $216.17 → $215.60 (-0.3%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-11",
-   "headline": "Mean price target: $1,576.35 → $1,467.12 (-6.9%) — Nasdaq.com / Zacks",
+   "date": "2026-12-12",
+   "headline": "Mean price target: $1,570.58 → $1,405.58 (-10.5%) — Nasdaq.com / Zacks",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
+   "kind": "estimate"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Low price target: $775.00 → $300.00 (-61.3%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
    "date": "2026-12-11",
-   "headline": "Low price target: $775.00 → $760.00 (-1.9%) — Nasdaq.com / Zacks",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
-   "kind": "estimate"
+   "headline": "MU closed $756.75 on 2026-12-11, +4.1% vs $727.08 on 2026-12-04 (Nasdaq.com official closes)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Price (Fri 11 Dec): MU rose 6.62% (+$46.98) to $756.75, from $709.77, recovering Thursday’s loss (day range $719.56–$764.42, ~43.3M shares vs ~31.1M average); after hours ~$762.50 (+0.8%, StockAnalysis). Drivers cited: the automotive LPDDR6 sampling announcement and the reopened $35.16B buyback authorisation. Chips rebounded while the broad market was mixed: PHLX Semiconductor +4.24% to 9,167.84, Broadcom +8.72%, Nvidia +1.56%; Nasdaq +1.09%, S&P 500 +0.28%, Dow −0.31% (second straight weekly loss of more than 3%). Neoclouds fell again (CoreWeave −7.24%, Nebius −6.58%) (Motley Fool; StockAnalysis; Chip Dispatch, 2026-12-11)",
+   "url": "https://www.fool.com/investing/2026/12/11/why-micron-stock-was-up-today/",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Korea (Fri 11 Dec close): Samsung Electronics −5.89% to ₩175,900 and SK hynix −8.12% to ₩1,165,000 on AI “circular financing” fears after Nscale’s project pause and the in-line US CPI; foreign investors net sold ₩2.69T of KOSPI shares, the most in about five weeks (₩5.8T+ this week) (Korea Herald via MK; Financial News, 2026-12-11)",
+   "url": "https://www.mk.co.kr/en/stock/12232247",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Earnings preview (TrendForce, 11 Dec): weakening NAND prices are the main test of management’s tight-supply view for 2027–28. The 128Gb MLC NAND contract average fell 8.0% m/m to $28.2 in November, the first monthly drop since late 2024, and TrendForce expects NAND contract prices to turn down in 1Q27 and possibly deepen through the year. Micron guided FQ1 non-GAAP gross margin to 86.25% after a record 87% in FQ4; its near-exit from mobile NAND toward data-centre SSDs may cushion the impact (third-party commentary) (TrendForce (citing Bloomberg, Hankyung/DRAMeXchange), 2026-12-11)",
+   "url": "https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Policy: the agreed FY2027 NDAA text from the House and Senate Armed Services leaders includes the MATCH Act, which names CXMT and YMTC and would push allied toolmakers (mainly ASML) to match US export controls on immersion DUV lithography and advanced bonding tools, including servicing of tools already in China, with exemptions for Samsung and SK hynix fabs in China. It also carries the AI Oversight Act and Chip Security Act; China has warned of countermeasures. YMTC’s planned four new Wuhan fabs could face equipment shortages (MK). The bill still needs to pass both chambers (NoCutNews (Reuters/Yonhap); MK, 2026-12-11)",
+   "url": "https://en.nocutnews.co.kr/news/6620227",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "DRAM spot (DRAMeXchange session averages, 11 Dec): DDR5 16Gb $54.833 (−1.79%), DDR4 16Gb $70.625 (−1.40%), DDR4 8Gb $40.321 (−0.70%); buyers cautious on demand uncertainty. DDR5 16Gb is down ~9% from ~$60.33 on 27 Nov (DRAMeXchange (TrendForce) spot, 2026-12-11)",
+   "url": "https://www.trendforce.com/price/dram/dram_spot",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Taiwan labour (11 Dec): Micron Taoyuan union chair Lin Che-jui and secretary Chen Yen-kai passed 100+ hours on hunger strike outside Taoyuan City Hall (day 5), demanding a certificate for a cross-site Micron affiliated-companies union covering Taoyuan and Taichung. Taoyuan city says its position is unchanged and it awaits the Ministry of Economic Affairs ruling on the companies’ control relationship. Taichung vote closes 13 Dec (Newtalk; ETtoday; UDN, 2026-12-11)",
+   "url": "https://newtalk.tw/news/view/2026-12-11/1076465",
+   "kind": "news"
   },
   {
    "date": "2026-12-11",
@@ -43,15 +97,21 @@
   },
   {
    "date": "2026-12-10",
-   "headline": "MU closed $709.77 on 2026-12-10, -6.7% vs $761.10 on 2026-12-03 (Nasdaq.com official closes)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "headline": "Price (Thu 10 Dec): MU fell 3.97% (−$29.31) to $709.77, from $739.08, giving back part of the 11% buyback rally; it traded as high as ~$776.73 (+5.1%) early before reversing (day range ~$705–$777) on ~45.8M shares. After hours ~$707.75 (−0.3%, Nasdaq.com). Broad sell-off on sticky inflation and AI-financing fears: S&P 500 −2.91%, Nasdaq Composite −3.03%, Dow −3.13% (−1,587 points), PHLX Semiconductor −4.69%; Nvidia −5.46%, AMD −6.94%, Intel −7.42%, SanDisk −8.55%; Broadcom +2.0% (Motley Fool; StockAnalysis; Nasdaq.com, 2026-12-10)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-why-micron-stock-fell-4-today-despite-a-massive-usd35-billion-buyback/",
    "kind": "price"
   },
   {
    "date": "2026-12-10",
-   "headline": "Price (Thu 10 Dec): MU fell 3.97% (−$29.31) to $709.77, from $739.08, giving back part of the 11% buyback rally; it traded as high as ~$776.73 (+5.1%) early before reversing (day range ~$705–$777) on ~45.8M shares. After hours ~$707.75 (−0.3%, Nasdaq.com). Broad sell-off on sticky inflation and AI-financing fears: S&P 500 −2.91%, Nasdaq Composite −3.03%, Dow −3.13% (−1,587 points), PHLX Semiconductor −4.69%; Nvidia −5.46%, AMD −6.94%, Intel −7.42%, SanDisk −8.55%; Broadcom +2.0% (Motley Fool; StockAnalysis; Nasdaq.com, 2026-12-10)",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-why-micron-stock-fell-4-today-despite-a-massive-usd35-billion-buyback/",
-   "kind": "price"
+   "headline": "Product: after the close on 10 Dec Micron said it is the first to ship qualified samples of automotive-grade LPDDR6, built on its 1-gamma node, with ~80% more bandwidth than a comparable LPDDR5X setup (above 2 TB/s of system bandwidth) for ADAS, robotaxis, in-vehicle AI and physical AI such as humanoid robots. These are samples for partner qualification (Motley Fool names Qualcomm and Mobileye), not volume production (Micron (press release); Motley Fool, 2026-12-10)",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Competitor (SanDisk at Barclays conference, 10 Dec): CEO David Goeckeler said consumer device demand was slightly weaker than expected over the past two to three months and now sees consumer NAND bit demand flat to slightly down in 2027, while hyperscalers still seek more capacity. Long-term agreements cover ~50% of FY27 and more than two-thirds of FY28 bit commitments (three of eight deals with hyperscalers; average term ~4 years, with price floors and ceilings). TrendForce has cut its 4Q26 NAND contract forecast to +8–13% and sees −0–5% q/q in 1Q27 (TrendForce; Investing.com; Seeking Alpha, 2026-12-10)",
+   "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/",
+   "kind": "news"
   },
   {
    "date": "2026-12-10",
@@ -172,6 +232,12 @@
    "headline": "Price (Tue 8 Dec): MU fell 1.91% (−$12.97) to $665.15 at the official close, from $678.12, after trading between ~$658.35 and ~$688.56 on ~24.8M shares; after hours ~$662 (−0.4%, 6:41 pm ET, Nasdaq.com). Driver: Stifel target cut (below) a day after the Bernstein downgrade. PHLX Semiconductor −0.65% (third straight fall, −10.7% over three sessions), Nvidia −0.55% (fifth straight loss), AMD −2.3%, SanDisk −1.35%; S&P 500 +0.48%, Nasdaq Composite +0.84% (StockAnalysis; Investing.com; Nasdaq.com; News1, 2026-12-08)",
    "url": "https://stockanalysis.com/stocks/mu/history/",
    "kind": "price"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Pricing: ETNews reported that Samsung raised fourth-quarter DRAM contract prices about 20% from the third quarter (major products up 15% to more than 20%), led by HBM and server DRAM, after reported rises in every quarter of 2026; Samsung did not disclose prices (press report). Contrasts with weakening spot prices and Bernstein’s call that DRAM peaks in ~12 months (Electronic Times (ETNews); TrendForce, 2026-12-08)",
+   "url": "https://en.etnews.com/20261208200004",
+   "kind": "news"
   },
   {
    "date": "2026-12-08",
@@ -297,60 +363,6 @@
    "date": "2026-12-05",
    "headline": "Product mix: widely reported over the weekend (Tom’s Hardware 5 Dec, Seoul Economic Daily 6 Dec), CEO Mehrotra said at the UBS conference (1 Dec) that Micron is “pretty much out of mobile NAND”, after de-emphasising it last year; NAND output now goes mainly to data-centre SSDs (nearly $10B of FQ4 FY26 NAND revenue of $14.1B, per TIKR), while Micron keeps supplying LPDDR5X and LPDDR6 DRAM to phone makers. Freed-up mobile NAND supply is expected to be absorbed by YMTC, Samsung and SK hynix. Restates earlier comments; no new company announcement (Tom’s Hardware; TrendForce; Seoul Economic Daily, 2026-12-05)",
    "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "MU −4.47% to $727.08 on Fri 4 Dec (from $761.10; −$34.02; day range $705.63–$743.43, ~35.5M shares; after hours $715.05, −1.66%, 6:42 pm ET per Nasdaq.com), giving back most of the Goldman-upgrade rally as AI stocks sold off on the WSJ report that OpenAI is behind its fourth-quarter revenue target. Nvidia −7.81% (10-Q delay), AMD −8.01%, Broadcom −7.82%, Intel −7.22%; PHLX Semiconductor index −6.4% (Yonhap Infomax); Western Digital −4.24%, SanDisk +1.32%; Nasdaq −2.37%. Not a ≥5% move; MU is ~40% below its 25 Jun closing high of $1,213.56 and trades at ~4.16x FY27 consensus EPS of $174.66 (Nasdaq/Zacks) (Nasdaq.com; Motley Fool; CNBC; Yonhap Infomax, 2026-12-04)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Competitor (NAND): SK hynix's US subsidiary Solidigm dropped plans for a ≥$45B two-fab NAND campus in Marcy, New York, terminating its land option (New York governor's office confirmed, 4 Dec), after SK hynix struggled to win US approval to ship tools to expand its Dalian, China NAND plant. SK hynix's Cheongju M17 fab starts construction in February, with production targeted for 1H29 (Reuters via Investing.com; DCD; The Korea Herald, 2026-12-04)",
-   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "AI demand: the Wall Street Journal reported (3 Dec, late) that OpenAI ended November at about $50B annualised revenue, roughly flat since end-September and almost 20% below its internal fourth-quarter target, after a muted GPT-6.2 debut; the FT reported on 1 Dec that OpenAI cut its fundraising target to up to $20B. OpenAI says enterprise run-rate doubled in 3Q and ads reached a $3B run-rate. The report hit neoclouds (CoreWeave −12.2%, Nebius −11.5%) and chips, reviving worries over the ~$750B of compute contracts OpenAI has signed through 2030 (Seoul Economic Daily) — a demand-durability question for 2028 memory rather than for 2027, which Micron says is >75% committed (CNBC (citing The Wall Street Journal); Reuters via Investing.com, 2026-12-04)",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Largest HBM customer: Nvidia said on 4 Dec it will miss the deadline for its fiscal 3Q 10-Q (first late filing since 2006), citing material weaknesses in internal control over financial reporting and an independent board investigation (opened 8 Nov) into CEO Jensen Huang’s relationships, a former EVP’s tie to a Super Micro sales executive and possible export-control violations; it is re-evaluating disclosures after this week’s hearings and shipments of products in Taiwan. Filing expected by Wednesday 9 Dec. NVDA −7.8%, −~1% after hours (CNBC; Reuters via The Guardian, 2026-12-04)",
-   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Taiwan labour: the third Micron–Taoyuan union mediation (4 Dec, ~5 hours) ended without agreement; the Taoyuan labour bureau says gaps on Micron’s 10-point plan narrowed but the cooling-off period and peace clause remain unresolved, and a fourth mediation is set for 18 Dec, 09:00. Micron asked the union to reply on its pay plan by 7 Dec so it can confirm the first quarterly profit bonus; the package includes a new quarterly profit bonus, wider Max-out production bonus, higher shift allowance, employer pension contribution raised to 10%, three extra leave days and an 8+2-year term (company estimate: total pay for 80%+ of staff could rise to ~2.7x). The union says Micron offered no counter-proposal and will start an indefinite hunger strike outside Taoyuan City Hall from 7 Dec over the delayed certificate for a Micron affiliated-companies union. Micron says Taoyuan operations are normal (PTS News; ETtoday; Newtalk, 2026-12-04)",
-   "url": "https://news.pts.org.tw/article/838589",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Korea: Samsung Electronics closed −6.07% (₩188,800) and SK hynix −6.28% (₩1,253,000) on 4 Dec after opening up as much as +4.7% and +7.0% on the US memory rally, snapping a six-session winning streak once the OpenAI report broke; foreign investors turned net sellers of ₩926.5B and the KOSPI fell 5.01% to 5,241.55 with program-selling sidecars triggered (Yonhap; CBC Globe; Seoul Economic Daily, 2026-12-04)",
-   "url": "https://www.yna.co.kr/view/AKR20261204041351008",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Competitors (NAND): Kioxia Holdings confidentially submitted a draft Form F-1 to the SEC on 4 Dec for a US listing of American depositary shares (timing, size and price undecided; SK hynix ADSs listed on Nasdaq in July). Goldman Sachs cut its SanDisk target to $180 but kept Buy; SanDisk recovered to close +1.32% at $102.46 (Reuters via Investing.com; Kioxia notice; Motley Fool, 2026-12-04)",
-   "url": "https://www.investing.com/news/stock-market-news/kioxia-files-draft-registration-to-list-shares-in-us-5066338",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "DRAM spot (DRAMeXchange session averages, 4 Dec): DDR5 16Gb $57.83 (−0.80%, from $58.30), DDR4 16Gb $73.50 (−0.51%), DDR4 8Gb $41.11 (−0.22%); TrendForce says suppliers turned reluctant to sell, so transactions were limited. Third-party tracker DDRWatcher (est., week to 4 Dec): DDR5 chip spot averaged $59.02 (−2.8% w/w) and DDR4 $43.41 (−3.7% w/w, seventh straight weekly decline), while DDR5 module pricing held at $244.33 — spot correction continues with no new contract reset (DRAMeXchange (TrendForce) spot; DDRWatcher, 2026-12-04)",
-   "url": "https://www.trendforce.com/price/dram/dram_spot",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Korea: Samsung closed +2.81% (₩201,000) and SK hynix +3.56% (₩1,337,000) on 3 Dec, back above ₩200,000 and ₩1.3M for the first time in 14 and 21 sessions (Hankyung). In Nextrade pre-market on 4 Dec, Samsung was +3.23% and SK hynix +4.71% at 08:04 KST after the US memory rally on the Goldman Micron upgrade (Newsis) (Hankyung; Newsis via Financial News, 2026-12-04)",
-   "url": "https://www.fnnews.com/news/202612040810321560",
    "kind": "news"
   }
  ]
