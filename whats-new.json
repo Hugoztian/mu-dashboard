@@ -1,39 +1,87 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-12 07:44 SGT",
- "from": "2026-12-05",
- "to": "2026-12-12",
+ "updated": "2026-12-14 07:44 SGT",
+ "from": "2026-12-07",
+ "to": "2026-12-14",
  "items": [
   {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "headline": "Ratings (buy/hold/sell): 27/1/0 → 26/2/0 — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "rating"
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "headline": "FQ1 FY27 consensus EPS: $37.95 → $38.01 (+0.2%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "headline": "FY28 consensus EPS: $216.17 → $215.60 (-0.3%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-12",
-   "headline": "Mean price target: $1,570.58 → $1,405.58 (-10.5%) — Nasdaq.com / Zacks",
+   "date": "2026-12-14",
+   "headline": "Mean price target: $1,570.58 → $1,467.12 (-6.6%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-12",
-   "headline": "Low price target: $775.00 → $300.00 (-61.3%) — Nasdaq.com / Zacks",
+   "date": "2026-12-14",
+   "headline": "Low price target: $775.00 → $760.00 (-1.9%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Competitor / pricing (Kiwoom, 14 Dec): Kiwoom cut its Samsung target to ₩270,000 from ₩290,000 and expects a 4Q26 miss (operating profit ₩124T vs its prior ₩134T) as conventional memory prices start falling sooner than expected: it now sees DRAM prices declining from 2Q27 and NAND from 1Q27, citing PC channel inventories above two quarters in places, smartphone channel inventory of about two months and weak Chinese cloud demand. It sees HBM rising from 7% of Samsung’s operating profit in 2026 to 63% in 2028 (broker estimates) (ChosunBiz (Kiwoom Securities), 2026-12-14)",
+   "url": "https://biz.chosun.com/en/en-finance/2026/12/14/ZGHBQMCDLRBJJMWCGT6SI25K5A/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Korea week ahead (14 Dec): after Friday’s slide (Samsung −5.89%, SK hynix −8.12%), Korean memory stocks look to Oracle (14 Dec) and Micron (17 Dec) for direction. TrendForce says major NAND makers have committed about half of next year’s capacity to long-term contracts and still sees 4Q26 NAND average prices up slightly q/q despite the 20% weekly wafer spot drop. Meritz notes combined November revenue of major Taiwanese server makers hit a record, suggesting AI hardware demand remains solid (News1 (TrendForce; Meritz Securities), 2026-12-14)",
+   "url": "https://www.news1.kr/en/economy/1000021582",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Price (weekend 12–13 Dec): no US session since Friday’s close of $756.75 (+6.62%); MU traded ~$770 late in Friday’s after-hours session (Investing.com). US stock futures rose on Sunday evening ahead of a week with Oracle (14 Dec) and Micron (17 Dec) earnings (Barron’s). MU is +165% year to date but ~40% below its $1,255 high (Barron's; Investing.com; Nasdaq.com, 2026-12-13)",
+   "url": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Earnings preview (FQ1 FY27, Thu 17 Dec after the close): FactSet data show Micron could overtake Nvidia as the biggest contributor to S&P 500 earnings growth this year (MarketWatch, 13 Dec). Consensus is about $38.28 non-GAAP EPS on ~$62.0B revenue versus guidance of $37.15–$39.15 and $60–63B; the Earnings Whispers ‘whisper’ is $39.86 (11 Dec). Options imply a move of about ±13.5% after the report (TipRanks, 11 Dec). Watch items: gross margin vs the 86.25% guide, DRAM/NAND pricing, new strategic customer agreements and buyback size. Third-party estimates, not company figures (MarketWatch (FactSet); Earnings Whispers; TipRanks, 2026-12-13)",
+   "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "HBM share (Counterpoint, 3Q26 revenue, estimate): SK hynix 44% (from 56% a year earlier), Samsung 35% (+12 pts) and Micron 21% (unchanged), narrowing the SK hynix–Samsung gap to 9 points. Counterpoint expects Samsung’s share to keep rising now that all three suppliers have HBM4 revenue (Yonhap (Counterpoint Research); Korea Times, 2026-12-13)",
+   "url": "https://en.yna.co.kr/view/AEN20261213001500320",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Spot (week of 7–11 Dec, DRAMeXchange session data): DDR5 16Gb weekly average $56.15 (−4.9% w/w, −6.7% over four weeks; $54.89 on 11 Dec), DDR4 (8Gb) $41.78 (−3.8%, eighth weekly fall), while DDR5 module spot was flat at $244.02 (−0.1%), so chip-price weakness is not yet passing through to modules; no new monthly contract print since 30 Oct. DRAMeXchange 7 Dec NAND wafer spot: 512Gb TLC $10.069 (−20.5% w/w), 256Gb TLC $12.696 (−23.7%). No spot sessions over the weekend (MemWatcher (DRAMeXchange data); DRAMeXchange, 2026-12-13)",
+   "url": "https://memwatcher.com/briefs/week-2026-50",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Policy update (to 13 Dec): the NDAA carrying the MATCH Act (CXMT/YMTC tool controls), AI Overwatch Act and Chip Security Act is stalled. On 10 Dec the House rejected the rule to take up the compromise NDAA 197–224, and Senate cloture on the megabill vehicle failed 45–50; CNBC says this ‘dims hopes’ for chip export controls this year. A stopgap funding bill to 19 Mar was signed on 12 Dec. House Rules meets 14 Dec 4 pm ET (05:00 SGT 15 Dec) on a reworked NDAA; the bill dies if not enacted before Congress ends on 3 Jan (CNBC; House Clerk / AP via NDAA.ai tracker, 2026-12-13)",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Taiwan labour (12 Dec report): Taoyuan union chair Lin Che-jui’s hunger strike passed 100+ hours and continues indefinitely until the cross-site affiliated-companies union is certified; the union protested again at Taoyuan City Hall on 11 Dec, arguing the Singapore holding structure makes the Taichung and Taoyuan subsidiaries plainly affiliated. The city says its stance is unchanged pending the Ministry of Economic Affairs’ ruling. The Taichung members’ vote (7–13 Dec, 3,000+ voters by 10 Dec) has closed; no result had been published at scan time. Fourth Micron–Taoyuan meeting 18 Dec (United Daily News; CivilMedia, 2026-12-12)",
+   "url": "https://udn.com/news/story/7240/9935305",
+   "kind": "news"
   },
   {
    "date": "2026-12-11",
@@ -333,36 +381,6 @@
    "date": "2026-12-07",
    "headline": "Korea (Mon 7 Dec, pre-open): Samsung Electronics and SK hynix traded ~1–2% higher in Nextrade pre-market trading (08:05–08:24 KST) after Friday’s −6.07%/−6.28% slide, as dip buyers treated the OpenAI news as priced in; the KOSPI fell 5.01% to 5,241.55 on 4 Dec, and this week brings the FOMC and Korea’s quarterly futures/options expiry. Separately, the industry said on 7 Dec that SK hynix has brought forward the opening of the first cleanroom at its Yongin Y1 fab to February 2027 from May, with first wafer output targeted for 4Q27 and the remaining five cleanrooms built in stages through 2030 (Digital Today) — new competitor DRAM capacity that mostly lands in 2028 (News1; Newspim; Digital Today, 2026-12-07)",
    "url": "https://www.news1.kr/finance/market-exr/6377774",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Export policy: on the Sunday shows (6 Dec) Republican and Democratic senators called for closer scrutiny of Nvidia’s China business and Commerce Secretary Lutnick’s export enforcement. Sen. Kennedy said Congress could move export-control authority from Commerce to Treasury or State if Lutnick’s answers fall short; Sen. Warren said the Banking Committee is pursuing a bipartisan bill to block advanced chip exports to China, restrict chipmaking-equipment exports and require location tracking on US-made chips; Chair Tim Scott will ask Nvidia board members to testify. Lutnick’s Senate Banking appearance is on 17 Dec (moved from 10 Dec; public hearing per The Washington Post) — the same day as Micron’s earnings. Attorney General Blanche said there is so far no evidence Nvidia or Huang committed a crime but the export probes continue (CNBC) (Reuters via Investing.com; CNBC; The Washington Post, 2026-12-06)",
-   "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "China competitor (CXMT, third-party estimates): a Morgan Stanley report says CXMT began mass production of HBM3E in November with initial yields of about 40%, above the 20–30% previously reported for Chinese HBM, and sees yields rising to 50–70% by 2Q27 (reported by Kuai Technology on 5 Dec and Commercial Times on 6 Dec). The report puts China about two years behind in HBM3E, with CXMT’s parts likely going to Chinese AI-chip customers; Samsung/SK hynix HBM3E yields are estimated at ~70–80%. Not confirmed by CXMT. Micron says it is two to three nodes ahead of Chinese rivals (Commercial Times (citing Morgan Stanley via Kuai Technology), 2026-12-06)",
-   "url": "https://www.ctee.com.tw/news/20261206700074-439901",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Taiwan labour: the Taoyuan union confirmed that its chair Lin Che-jui and secretary Chen Yen-kai will begin an indefinite hunger strike outside Taoyuan City Hall at 10:00 on Mon 7 Dec (press conference 09:30), staffed 24 hours by rotating supporters, until the city issues a certificate for the proposed Micron affiliated-companies union; the union says ~7,535 Taichung and Taoyuan staff have applied to join. The city labour bureau says it has written to the relevant ministries three times (2 Nov, 13 Nov, 3 Dec) to confirm whether Micron Taiwan’s two entities are affiliated, and has asked the health bureau to provide medical support. On pay, the union says it no longer insists on a raise but wants a clear bonus formula; Micron estimates total pay for 80%+ of staff could reach ~2.7x and says Taoyuan operations are normal. Fourth mediation 18 Dec (Marketersgo; Mirror Media; Taoyuan Industrial Union statement, 2026-12-06)",
-   "url": "https://www.mnews.tw/story/mm-20261205-236pol-194620",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "DRAM spot, week to 4 Dec (third-party weekly averages of DRAMeXchange sessions): DDR5 16Gb chips $59.02 (−2.8% w/w, −3.3% over four weeks; week-low daily print $57.94), DDR4 $43.41 (−3.7% w/w, seventh straight weekly fall, −16.2% over 12 weeks), DDR5 16GB UDIMM modules flat at $244.33; DDRWatcher keeps the market in a ‘correction’ regime for a fourth week, with no new contract reset visible. Spot covers a small share of volume; contract prices (most of Micron’s sales) were still rising in November (DDRWatcher (DRAMeXchange session averages, third-party); MoneyLand, 2026-12-06)",
-   "url": "https://ddrwatcher.com/briefs/week-2026-49",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-05",
-   "headline": "Product mix: widely reported over the weekend (Tom’s Hardware 5 Dec, Seoul Economic Daily 6 Dec), CEO Mehrotra said at the UBS conference (1 Dec) that Micron is “pretty much out of mobile NAND”, after de-emphasising it last year; NAND output now goes mainly to data-centre SSDs (nearly $10B of FQ4 FY26 NAND revenue of $14.1B, per TIKR), while Micron keeps supplying LPDDR5X and LPDDR6 DRAM to phone makers. Freed-up mobile NAND supply is expected to be absorbed by YMTC, Samsung and SK hynix. Restates earlier comments; no new company announcement (Tom’s Hardware; TrendForce; Seoul Economic Daily, 2026-12-05)",
-   "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
    "kind": "news"
   }
  ]
