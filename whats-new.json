@@ -1,39 +1,99 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-15 10:47 SGT",
- "from": "2026-12-08",
- "to": "2026-12-15",
+ "updated": "2026-12-16 07:43 SGT",
+ "from": "2026-12-09",
+ "to": "2026-12-16",
  "items": [
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "headline": "Ratings (buy/hold/sell): 26/2/0 → 27/2/0 — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "rating"
   },
   {
-   "date": "2026-12-15",
-   "headline": "FQ1 FY27 consensus EPS: $37.95 → $38.01 (+0.2%) — Nasdaq.com / Zacks",
+   "date": "2026-12-16",
+   "headline": "FQ1 FY27 consensus EPS: $37.95 → $38.22 (+0.7%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "headline": "FY27 consensus EPS: $174.66 → $174.39 (-0.2%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "headline": "FY28 consensus EPS: $216.17 → $212.10 (-1.9%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
   },
   {
-   "date": "2026-12-15",
-   "headline": "Mean price target: $1,538.27 → $1,429.46 (-7.1%) — Nasdaq.com / Zacks",
+   "date": "2026-12-16",
+   "headline": "Mean price target: $1,519.04 → $1,429.46 (-5.9%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Korea (Tue 15 Dec close and 16 Dec pre-market): the KOSPI fell 2.36% to 5,010.04 on foreign net selling of ₩2.8T. SK hynix fell 3.02% to ₩1,155,000 and Samsung Electronics 2.17% to ₩171,700. SK hynix has completed ~99% of its ₩20T buyback (₩19.2T of net purchases since 29 Oct), removing a major source of buying. On 16 Dec at 08:07 KST on NXT pre-market, Samsung traded at ₩171,700 (−1.22%) and SK hynix at ₩1,155,000 (−2.86%) after the hot US PPI print (Korea Times (Yonhap); Digital Times, 2026-12-16)",
+   "url": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Analyst (15 Dec): Baird (Tristan Gerra) reiterated Outperform and a $1,520 target (no change). Baird stays constructive on calendar 2027: DRAM supply bit growth slows from 2026 while server DRAM demand runs well ahead of supply. Chinese hyperscalers pulling back 2027 orders has a slight effect on pricing as supply is reallocated to US hyperscalers. Baird lowered its 2028 DRAM ex-HBM price assumptions, citing neocloud demand risk, but offset this with stronger HBM pricing and mix; it calls the stock cheap on 2028 EPS. No other named target changes on 15 Dec (TipRanks lists Morgan Stanley’s $1,080 again on 15 Dec, unchanged from 14 Dec) (Investing.com; Motley Fool; StreetInsider, 2026-12-15)",
+   "url": "https://za.investing.com/news/stock-market-news/baird-reiterates-micron-stock-outperform-with-1520-target-on-2028-outlook-93CH-4629145",
+   "kind": "target"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "MU closed $743.26 on 2026-12-15, +11.7% vs $665.15 on 2026-12-08 (Nasdaq.com official closes)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Price (Tue 15 Dec): MU rose 0.49% (+$3.61) to $743.26, from $739.65, but gave back most of an early gain (open $757.40, high $776.59, about +5.0%; low $742.00; ~41.7M shares vs ~31.6M average); after hours ~$745. Support came from Baird’s reiterated $1,520 target and Oracle’s +9.9% jump after its results. The wider market fell after November core PPI rose 0.4% m/m (expected 0.2%) and Fed officials pointed to more rate hikes: Dow −1.62% to 47,713.51 (erasing its 2026 gain), S&P 500 −1.30% to 6,893.46, Nasdaq Composite −0.87%; PHLX Semiconductor −0.52%, Nvidia −3.6% to a 52-week low, SK hynix ADR −5.4% (StockAnalysis; Motley Fool; AP; Digital Times, 2026-12-15)",
+   "url": "https://stockanalysis.com/stocks/mu/history/",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Policy (15 Dec, 4:54 pm ET): the House again rejected the rule for the FY2027 NDAA (H. Res. 1699), 212–216. Four Republicans (Massie, Spartz, Davidson, Burchett) joined all Democrats, who object to the lack of Iran war-powers limits. This is the second failed rule in a week (10 Dec: 197–224). The bill carries the MATCH Act (allied tool controls on CXMT/YMTC), the AI Overwatch Act and the Chip Security Act. Congress is due to leave for the holidays at the end of the week, and the path forward is unclear (Breaking Defense). The bill lapses if it is not enacted before 3 Jan, so the CXMT/YMTC tool provisions may slip into 2027 (House Clerk (Roll Call 359); Breaking Defense; The Hill, 2026-12-15)",
+   "url": "https://clerk.house.gov/Votes/2026359",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Export controls (15 Dec, effective the same day): BIS issued an interim final rule adding a worldwide licence requirement for large-scale helium refrigeration systems, cryogenic chip-design (Cryo-ECAD) software, ultra-stable resonator cavities, and backside power delivery (BSPD) software and technology. It adds four ECCNs and revises four, with comments invited. The rule targets quantum and leading-edge logic tooling, not memory chips, and it does not name CXMT or YMTC; little direct effect on Micron is expected (assessment) (Federal Register (BIS interim final rule), 2026-12-15)",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "AI capex sentiment (BofA December Global Fund Manager Survey, 161 managers with $464B AUM, polled 4–10 Dec, published 15 Dec): 56% expect an AI hyperscaler to announce a capex cut within six months, up from 30% in October. The top tail risks are an AI bubble (35%) and an AI hyperscaler credit event (34%); only 14% want companies to spend more, the fewest since April 2020. This is a survey of investor expectations, not a company announcement (investingLive (BofA Global Fund Manager Survey); Digital Times, 2026-12-15)",
+   "url": "https://investinglive.com/stocks/bofa-fund-manager-survey-hedge-funds-have-capitulated-but-everyone-else-is-all-in/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "HBM competition (15 Dec, follow-up to the Samsung HBM4E report): Samsung’s March 2027 HBM4E is a 48GB 12-high stack at 14 Gbps per pin (up to 16) on its 1c DRAM process with an in-house 4nm base die. It is expected to cost ~15% more per bit than HBM4. Reports say Nvidia’s Rubin Ultra moved to 8-high stacks and that some racks will use 8-high HBM4 from 2Q27, while Nvidia says the product is on track for 2027. SK hynix and Micron target HBM4E in 2027 with no month given. Micron’s first HBM4E is a JEDEC-standard part on a TSMC base die. Industry estimates put Samsung’s HBM DRAM capacity at ~200k wafers/month, rising to ~300k in 2028 (Tom's Hardware (Seoul Economic Daily, SemiAnalysis, ZDNet Korea), 2026-12-15)",
+   "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "DRAM spot (DRAMeXchange session averages, 15 Dec): DDR5 16Gb $53.20 (−1.48%), DDR4 16Gb $69.00 (−0.90%), DDR4 8Gb $40.143 (−0.22%), DDR3 4Gb $13.895 (+0.94%). DXI note: chip prices across brands and densities are still falling, and buyers are not active in price inquiries. Third-party tracker (Qihan, TrendForce data): DDR5 16Gb spot −11.8% m/m but +101.8% y/y. No new monthly contract print since 30 Oct (DRAMeXchange (TrendForce) spot and DXI daily note, 2026-12-15)",
+   "url": "https://www.trendforce.com/price/dram/dram_spot",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Earnings set-up (15 Dec): consensus for FQ1 FY27 is ~$38.29 non-GAAP EPS on ~$61.83B revenue (TipRanks). The Zacks feed on Nasdaq.com moved its FQ1 mean to $38.22 from $38.01, with two upward revisions and the high estimate up to $39.62 from $38.56; FY27/FY28 means, the $1,429.46 target mean and 27 Buy / 2 Hold ratings are unchanged (guide: $61.5B ± $1.5B, gross margin ~86.25%, EPS $38.15 ± $1.00). The Street sees FQ2 revenue near $67.3B; Mizuho expects a February-quarter guide of ~$70B vs ~$66.9B consensus (estimates). Investing.com cites options pricing of ~8.7% for the post-earnings move. Investors will watch HBM/DRAM pricing beyond 2027, NAND softness, Chinese cloud demand and the pace of buybacks under the $35.16B authorisation (TipRanks; Investing.com; Nasdaq.com (Zacks), 2026-12-15)",
+   "url": "https://www.tipranks.com/news/micron-mu-reports-q1-earnings-this-week-3-things-to-watch",
+   "kind": "news"
   },
   {
    "date": "2026-12-15",
@@ -64,12 +124,6 @@
    "headline": "Analysts (14 Dec, earnings previews): five brokers cut targets but kept positive ratings — BofA $1,550 → $950 (Buy; favours selective 2027 exposure), Morgan Stanley $1,200 → $1,080 (Overweight; expects ‘a good quarter’ but says it may be priced in after a 25% rebound, ‘bigger questions’ on durability), Wedbush (Matt Bryson) $1,400 → $1,200 (Outperform; estimates trimmed for softer secondary-market prices, sees high-single-digit DRAM/NAND ASP rises in 1Q27, then flattening or declines in standard memory), Cantor Fitzgerald (C.J. Muse) $2,000 → $1,500 (Overweight, sector top pick; expects a ‘modest beat and raise’ and tight supply through 2028) and Susquehanna (Mehdi Hosseini) $2,000 → $1,750 (Positive). Rosenblatt (Kevin Cassidy) reiterated Buy, $1,900 (TheFly via TipRanks; Benzinga; GuruFocus; Motley Fool, 2026-12-14)",
    "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64126550/why-are-micron-technology-analysts-slashing-price-targets-ahead-of-q1-earnings",
    "kind": "target"
-  },
-  {
-   "date": "2026-12-14",
-   "headline": "MU closed $739.65 on 2026-12-14, +9.1% vs $678.12 on 2026-12-07 (Nasdaq.com official closes)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
   },
   {
    "date": "2026-12-14",
@@ -339,72 +393,6 @@
    "date": "2026-12-09",
    "headline": "Korea (Wed 9 Dec, pre-open): Samsung Electronics traded −0.6% (₩185,800) and SK hynix −1.6% (₩1,240,000) in Nextrade pre-market trading around 08:00 KST, after the PHLX Semiconductor index fell 0.65% and Micron ~2% overnight, ahead of the Fed decision. On 8 Dec Samsung closed +0.81% at ₩187,000 and SK hynix +2.92% at ₩1,270,000 (first gain in three sessions); the KOSPI rose 2.00% to 5,328.41 (Yonhap/YTN) (Newsis via Financial News; Digital Times, 2026-12-09)",
    "url": "https://www.fnnews.com/news/202612090805259371",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Analyst: Stifel (Brian Chin) kept Buy but cut its target to $1,000 from $1,500 (~5x its CY2027 EPS estimate), citing NAND spot pressure and softer mobile and China-cloud demand that could push NAND contract prices to moderate or fall next year; it still sees DRAM undersupplied into 2027, notes Micron's DRAM:NAND sales ratio of ~3:1, 3–5-year customer agreements and >2/3 of NAND sales in enterprise SSD, and left near-term estimates unchanged. Benzinga consensus target now $1,442.78 (Investing.com; Benzinga; GuruFocus, 2026-12-08)",
-   "url": "https://www.investing.com/news/analyst-ratings/stifel-cuts-micron-stock-price-target-to-1000-on-nand-pressure-93CH-5072951",
-   "kind": "target"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Price (Tue 8 Dec): MU fell 1.91% (−$12.97) to $665.15 at the official close, from $678.12, after trading between ~$658.35 and ~$688.56 on ~24.8M shares; after hours ~$662 (−0.4%, 6:41 pm ET, Nasdaq.com). Driver: Stifel target cut (below) a day after the Bernstein downgrade. PHLX Semiconductor −0.65% (third straight fall, −10.7% over three sessions), Nvidia −0.55% (fifth straight loss), AMD −2.3%, SanDisk −1.35%; S&P 500 +0.48%, Nasdaq Composite +0.84% (StockAnalysis; Investing.com; Nasdaq.com; News1, 2026-12-08)",
-   "url": "https://stockanalysis.com/stocks/mu/history/",
-   "kind": "price"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Pricing: ETNews reported that Samsung raised fourth-quarter DRAM contract prices about 20% from the third quarter (major products up 15% to more than 20%), led by HBM and server DRAM, after reported rises in every quarter of 2026; Samsung did not disclose prices (press report). Contrasts with weakening spot prices and Bernstein’s call that DRAM peaks in ~12 months (Electronic Times (ETNews); TrendForce, 2026-12-08)",
-   "url": "https://en.etnews.com/20261208200004",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Legal (DRAM antitrust): in Garciaguirre v. Samsung (N.D. Cal.), three answers to the complaint were filed on 7 Dec, the court deadline (docket entries 74–76; entry 76 is Micron's answer with jury demand per DocketBird), after the 14 Nov ruling denying the motion to dismiss. Their contents have not been reported yet; next step is the initial case management conference on 12 Jan 2027. The ruling is a pleading-stage decision, not a finding of wrongdoing (CourtListener (N.D. Cal. docket 5:26-cv-06345); DocketBird, 2026-12-08)",
-   "url": "https://www.courtlistener.com/docket/73532135/garciaguirre-v-samsung-electronics-co-ltd/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Taiwan labour (8 Dec): the Taoyuan union hunger strike outside Taoyuan City Hall entered its second day (30+ hours), joined by Taichung representatives. The union says the Ministry of Economic Affairs company registry shows the chairs and directors of Micron Technology Taiwan (wafer) and Micron Memory Taiwan were changed on 7–8 Dec from the same three people to two different groups, and fears this will be used to deny that the two are affiliated companies (Company Act art. 369-3); it asks that the 27 Oct application date be used. The city says it is still waiting for the ministry. A Taichung staff vote runs to 13 Dec; ~7,000 Taichung staff have applied to join. Fourth mediation: 18 Dec. Union claims; no Micron comment reported (Taiwan News (citing PTS/UDN); Civil Media (union statement); Liberty Times, 2026-12-08)",
-   "url": "https://www.taiwannews.com.tw/news/6486151",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "HBM pricing (third-party estimates, 8 Dec): Bernstein expects HBM4 at ~$4–5 per Gb in 2027, nearly double this year, with overall HBM ASP up 2.0–2.2x and HBM bit shipments up ~50%; HSBC sees HBM ASP rising from $2.2/Gb in 2026 to $3.7 in 2027 and $4.8 in 2028. Samsung and SK hynix HBM capacity for 2027 is described as sold out. By contrast DRAMeXchange DDR5 16Gb spot ($56.83 on 8 Dec) is down 5.6% in a month and 512Gb TLC NAND wafer spot down >30%; TrendForce sees PC DRAM contract increases slowing and stopping in 2H27, with some NAND contract prices already falling in November (MoneyToday (citing Bernstein, HSBC, DRAMeXchange, TrendForce), 2026-12-08)",
-   "url": "https://www.mt.co.kr/en/industry/2026/12/08/2026120816083047836",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "DRAM spot (DRAMeXchange session averages, 8 Dec): DDR5 16Gb $56.50 (−1.05%, from $57.10), DDR4 16Gb $73.00 (−0.34%), DDR4 8Gb $40.804 (−0.52%); TrendForce describes a quiet market, insufficient buyer demand and mainly wait-and-see trading (DRAMeXchange (TrendForce) spot, 2026-12-08)",
-   "url": "https://www.trendforce.com/price/dram/dram_spot",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "China competitor (YMTC, third-party estimates): Omdia projects YMTC's quarterly NAND wafer input at ~666k in 4Q27 (from 345k in 1Q26), ~48% above SK hynix/Solidigm (~450k), driven by its third Wuhan fab (575k wafers/yr in 2027 est.). Counterpoint: YMTC 3Q26 NAND bit shipments +~50% y/y to a 16% share (Samsung 24%, SK hynix 21%) but fifth by revenue (13%); NAND bit output seen +~20% in 2027. Jiji (8 Dec) reports YMTC plans four more Wuhan fabs from 2027 (up to a seventh) (The Korea Herald (citing Omdia, Counterpoint); Jiji Press, 2026-12-08)",
-   "url": "https://www.koreaherald.com/article/10962759",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Export policy (8 Dec): after November's US rules, TSMC has reportedly halted shipments to certain Chinese customers pending export licences and could freeze wafer starts for affected orders from 1Q27; Samsung and TSMC also flagged some consumer and automotive shipment suspensions. The rules subject logic chips at 16/14nm or finer (or non-planar) to compliance review; approved designers such as Nvidia, AMD, Alphabet and Amazon keep a compliance pathway. Relevance: further pressure on Chinese device and cloud demand cited by Bernstein and Stifel (TrendForce (citing Commercial Times, Nikkei Asia, FT), 2026-12-08)",
-   "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "AI capex (third-party estimates, 7–8 Dec): Bloomberg Intelligence cut its 2027–2030 neocloud capex forecast (CoreWeave, Nebius, Nscale, Iren etc.) to $754.8B from $1.27T (~−40%) on financing, permitting and build constraints, and trimmed Microsoft and Amazon by 11% and 2%; it sees hyperscaler plus neocloud capex growth slowing from ~40% in 2027 to high single digits in 2028 (Taipei Times (Bloomberg Intelligence); Quartz, 2026-12-08)",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/08/2003869052",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Korea (Tue 8 Dec, pre-open): Samsung Electronics traded ~−1.6% to −1.7% and SK hynix ~−2.4% in Nextrade pre-market trading around 08:05 KST, after the Bernstein call and the US chip selloff. On 7 Dec Samsung closed −1.75% at ₩185,500 and SK hynix −1.52% at ₩1,234,000 (second straight decline, foreign net selling); the KOSPI fell 0.34% to 5,223.94 (Newsis via Financial News; Aju Business Daily; Yonhap, 2026-12-08)",
-   "url": "https://www.fnnews.com/news/202612080813516651",
    "kind": "news"
   }
  ]
