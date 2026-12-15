@@ -10,7 +10,7 @@
 <script>(function(){var h=document.documentElement;try{var t=localStorage.getItem('mu-theme');if(t==='light'||t==='dark')h.dataset.theme=t;}catch(e){}})();</script>
 <script src="chart.umd.min.js"></script>
 <script>if(!window.Chart){document.write('<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"><\/script>')}</script>
-<script src="data.js?v=1797292326"></script>
+<script src="data.js?v=1797302855"></script>
 <style>
 :root{--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","SF Pro Icons","Helvetica Neue",Helvetica,Arial,sans-serif;
  --bg:#f5f5f7;--panel:#ffffff;--panel2:#fafafc;--line:rgba(0,0,0,.08);--hair:#d2d2d7;--txt:#1d1d1f;--mut:#6e6e73;--mut2:#86868b;
@@ -175,6 +175,7 @@ footer b{color:var(--txt);font-weight:500}
 <section id="s-cycle"></section>
 <section id="s-capacity-capex"></section>
 <section id="s-fabs"></section>
+<section id="s-bbtracker"></section>
 <section id="s-buybacks"></section>
 <section id="s-insiders"></section>
 <section id="s-calls"></section>
@@ -193,7 +194,7 @@ const D = window.MU_DATA,
 const TABS = [['overview', 'Overview', ""], ['financials-returns', 'Financials & Returns', ""], ['memory-capacity', 'Memory & Capacity', ""], ['earnings-street', 'Earnings & Street', ""], ['comp-china', 'Competition & China', ""], ['people-sources', 'People & Sources', ""]];
 const TAB_GROUPS = {
   overview: ['overview'],
-  'financials-returns': ['financials', 'revenue', 'buybacks'],
+  'financials-returns': ['financials', 'revenue', 'bbtracker', 'buybacks'],
   'memory-capacity': ['cycle', 'capacity-capex', 'fabs'],
   'earnings-street': ['calls', 'estimates', 'catalysts'],
   'comp-china': ['competition', 'china'],
@@ -1505,6 +1506,46 @@ function capex() {
     })
   });
 }
+/* ---------- buyback tracker (15 Dec 2026) ---------- */
+function bbtracker() {
+  const B = D.bbt,
+    el = $('#s-bbtracker');
+  if (!B || B.status === 'unavailable' || !B.kpis) {
+    el.innerHTML = '<h2>' + L('Buyback tracker') + '</h2><div class="card mut">' + L('Buyback tracker data unavailable in this build.') + '</div>';
+    return;
+  }
+  const DT = s => s.replace(/\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*(?: \d{4})?/g, m => '<span class="nw">' + m + '</span>'),
+    T = s => DT(H(s)),
+    lk = u => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + L('source') + '</a>',
+    kp = B.kpis.map(k => '<div class="card kpi"><div class="l">' + E(k.l) + '</div><div class="v">' + E(k.v) + '</div><div class="s">' + T(k.s) + ' · ' + lk(k.url) + '</div></div>').join(''),
+    P = B.plans,
+    bo = B.blackout,
+    ul = a => '<ul class="notes">' + a.map(x => '<li>' + T(x) + '</li>').join('') + '</ul>',
+    com = B.commentary.map(c => '<div class="card" style="margin-bottom:12px"><div class="mut" style="font-size:12px"><span class="nw">' + E(fmtD(c.date)) + '</span> · ' + E(c.who) + ' · ' + lk(c.url) + '</div><div style="margin-top:6px;font-size:13.5px;line-height:1.5">' + T(c.text) + '</div></div>').join(''),
+    nx = '<div class="tblwrap"><table class="wrapt"><thead><tr><th>' + L('When') + '</th><th>' + L('What to watch') + '</th><th>' + L('Source') + '</th></tr></thead><tbody>' + B.next.map(n => '<tr><td class="nw">' + E(n.when || fmtD(n.date)) + '</td><td class="wrap">' + T(n.what) + '</td><td>' + lk(n.url) + '</td></tr>').join('') + '</tbody></table></div>';
+
+  function fmtD(s) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+    return m ? (+m[3]) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+m[2] - 1] + ' ' + m[1] : s || '';
+  }
+  el.innerHTML = '<h2>' + L('Buyback tracker') + '</h2>' +
+    '<div class="mut" style="font-size:12.5px;margin:-6px 0 14px;line-height:1.5">' + T(B.status) + ' ' + L('Updated') + ' <span class="nw">' + E(fmtD(B.asof)) + '</span>. ' + L('Figures from SEC filings; unknowns are marked “Not disclosed”. CHIPS Act limits are in the section below.') + ' <a href="#buybacks">' + L('Jump to CHIPS Act limits') + '</a></div>' +
+    '<div class="grid g4">' + kp + '</div>' +
+    tableHTML(B.quarterly) + tableHTML(B.monthly) +
+    '<h3>' + L('Rule 10b5-1 repurchase plans') + '</h3>' +
+    '<div class="card"><div><span class="pill planned">' + E(P.company.status.toUpperCase()) + '</span> <b style="margin-left:6px">' + L('Company repurchase plans') + '</b></div>' +
+    '<div style="margin-top:8px;font-size:13.5px;line-height:1.5">' + T(P.company.detail) + '</div>' +
+    '<ul class="notes">' + P.company.checked.map(c => '<li>' + E(c[0]) + ': ' + lk(c[1]) + '</li>').join('') + '<li>' + T(P.company.note) + '</li></ul></div>' +
+    '<div style="height:14px"></div>' + tableHTML(P.officers) +
+    '<h3>' + L('Management commentary on buybacks') + '</h3>' + com +
+    '<div class="card" style="margin-bottom:12px"><div class="mut" style="font-size:12.5px;line-height:1.5">' + T(B.framework) + '</div></div>' +
+    '<h3>' + L('Estimated blackout window') + '</h3>' +
+    '<div class="card"><div><span class="pill nonplan">' + E(bo.label) + '</span> <b style="margin-left:6px">' + E(bo.headline) + '</b></div>' +
+    '<div style="margin-top:10px;font-weight:600;font-size:13px">' + L('What the filings say') + '</div>' + ul(bo.facts) +
+    '<div style="margin-top:10px;font-weight:600;font-size:13px">' + L('Our inference') + '</div>' + ul(bo.inference) +
+    '<ul class="notes">' + bo.sources.map(s => '<li>' + E(s[0]) + ': ' + lk(s[1]) + '</li>').join('') + '</ul></div>' +
+    '<h3>' + L('Next data points') + '</h3>' + nx;
+}
 /* ---------- buybacks ---------- */
 function buybacks() {
   const B = D.bb,
@@ -2610,6 +2651,7 @@ const R = {
     cycle,
     'capacity-capex': capacityCapex,
     fabs: fabsHbm,
+    bbtracker,
     buybacks,
     insiders,
     calls,
@@ -2630,6 +2672,8 @@ const ALIAS = {
   financials: 'financials-returns',
   revenue: 'financials-returns',
   buybacks: 'financials-returns',
+  bbtracker: 'financials-returns',
+  buyback: 'financials-returns',
   cycle: 'memory-capacity',
   'capacity-capex': 'memory-capacity',
   fabs: 'memory-capacity',

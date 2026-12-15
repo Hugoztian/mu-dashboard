@@ -1,7 +1,7 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-15 07:51 SGT",
+ "updated": "2026-12-15 10:47 SGT",
  "from": "2026-12-08",
  "to": "2026-12-15",
  "items": [
@@ -34,6 +34,12 @@
    "headline": "Mean price target: $1,538.27 → $1,429.46 (-7.1%) — Nasdaq.com / Zacks",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/analyst-research",
    "kind": "estimate"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Buyback tracker added (Financials & Returns tab): $35.16B authorisation usable from 9 Dec, $650M repurchased in FY26 (none in FQ3–FQ4), no company Rule 10b5-1 repurchase plan disclosed. Next data points: FQ1 FY27 results 17 Dec (US) and the 10-Q that follows (Micron FY26 10-K and FQ1–FQ3 FY26 10-Qs (SEC EDGAR), 2026-12-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "kind": "news"
   },
   {
    "date": "2026-12-15",
