@@ -1,15 +1,75 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-23 08:28 SGT",
+ "updated": "2026-12-26 08:24 SGT",
  "from": "2026-12-16",
- "to": "2026-12-23",
+ "to": "2026-12-26",
  "items": [
   {
-   "date": "2026-12-22",
-   "headline": "MU closed $773.92 on 2026-12-22, +4.1% vs $743.26 on 2026-12-15 (Nasdaq.com official closes)",
+   "date": "2026-12-25",
+   "headline": "Competition & LTAs (24–25 Dec): Seoul Economic Daily reports Samsung Electronics and SK hynix have extended memory long-term supply agreements (LTAs) with global Big Tech buyers to seven years (up from five, locking in supply through 2033; Broadcom lifted commitments by $23.5B). Separately, The Korea Times (25 Dec) reports Samsung's DS division targets reclaiming the HBM lead in 2027, with LTAs signed with 10 major customers (10 more in talks), aiming for 60–70% of memory capacity under LTAs by 2030 and HBM4E mass production in 1H27 (Seoul Economic Daily; The Korea Times, 2026-12-25)",
+   "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "MU closed $760.19 on 2026-12-24, -11.6% vs $859.81 on 2026-12-17 (Nasdaq.com official closes)",
    "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
    "kind": "price"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Price (Wed 23 – Thu 24 Dec): MU edged down 0.37% (-$2.89) on Wed 23 Dec to $771.03 (intraday $755.50–$778.65) and fell 1.41% (-$10.84) on Thu 24 Dec (Christmas Eve 1:00 PM ET early close) to $760.19 (intraday $755.28–$783.35), down 1.77% since Tue 22 Dec ($773.92). US markets were closed Fri 25 Dec for Christmas Day (StockQuote; YCharts, 2026-12-24)",
+   "url": "https://www.stockquote.io/stocks/MU/history",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Policy — Trump says he will sign AI chip export bill (24 Dec): President Trump told NBC News he plans to sign the Export Controls Modernization Act of 2026 (passed 331–0 by the House on 21 Dec, combining the AI Overwatch Act, Chip Security Act and MATCH Act targeting allied chip-tool curbs on Chinese fabs incl. CXMT and YMTC), ahead of the 2 Jan signing deadline (SiliconANGLE; Forbes; Al Jazeera, 2026-12-24)",
+   "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "DRAMeXchange spot (24 Dec): DRAM spot weakened further on 24 Dec (18:10 GMT+8), with DDR5 16Gb (4800/5600) breaking below $50 to $49.167 (-0.67% session; -2.0% from $50.167 on 22 Dec), DDR4 16Gb (3200) at $64.875 (-0.95%) and DDR4 8Gb (3200) at $38.100 (-0.52%). Weekly NAND wafer spot remains at its 14 Dec print (512Gb TLC $9.375, 256Gb TLC $11.571) (DRAMeXchange / TrendForce (live fetch), 2026-12-24)",
+   "url": "https://www.trendforce.com/price/dram/dram_spot",
+   "kind": "spot"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "SEC filing: 4 (filed 2026-12-23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/0001354116-26-000004-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "SEC filing: SCHEDULE 13G (filed 2026-12-23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/0001104659-26-140573-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "SEC filing: DEFA14A (filed 2026-12-23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140314/0001104659-26-140314-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "SEC filings — 9.6% Wolfspeed stake & proxy supplement (23 Dec): Micron filed Schedule 13G disclosing a 9.6% passive stake in Wolfspeed (5,721,299 common shares issued 18 Dec plus pre-funded warrants for 2,883,398 shares capped at 9.99% beneficial ownership), tied to its $600M deal announced 17 Dec ($200M equity plus a New York cleanroom and land for Micron's first U.S. HBM advanced packaging site from 2028). Micron also filed DEFA14A solely correcting the 18 Nov 2026 Record Date share count to 1,134,663,328 for the 14 Jan 2027 Annual Meeting (SEC EDGAR (Schedule 13G & DEFA14A); TIKR.com, 2026-12-23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/0001104659-26-140573-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Insider Form 4 (23 Dec): Director MaryAnn Wright sold 5,000 shares (~$3.92M) across three open-market non-10b5-1 sales on 21–23 Dec (2,000 sh at $798.96, 1,500 sh at $776.51, 1,500 sh at $769.00), leaving 18,333 shares held directly (SEC EDGAR (Form 4), 2026-12-23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/0001354116-26-000004-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Analyst target (23 Dec): Phillip Securities maintained Buy on Micron while trimming its price target to $1,800 from $1,950, saying the 36% selloff from June highs went too far (~8.7x FY28E EPS) (TIKR.com, 2026-12-23)",
+   "url": "https://www.tikr.com/blog/phillip-securities-1800-target-says-microns-selloff-went-too-far",
+   "kind": "target"
   },
   {
    "date": "2026-12-22",
@@ -57,72 +117,6 @@
    "date": "2026-12-19",
    "headline": "Policy — NDAA / MATCH Act (18–19 Dec): after the Senate failed to advance the $1.15T FY2027 NDAA (InsideDefense), senators held last-ditch bipartisan revival talks on 19 Dec over a pre-conferenced version and a potential floor vote on Iran war-powers amendments ahead of the 3 Jan congressional lapse (Jewish Insider via ndaa.ai). The MATCH Act (allied chip-tool controls on CXMT and YMTC) remains tied to the bill's fate (ndaa.ai (Jewish Insider); InsideDefense, 2026-12-19)",
    "url": "https://ndaa.ai/updates/2026-12-19",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "SEC filing: S-3ASR (filed 2026-12-18)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/0001104659-26-138624-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "SEC filing: 10-Q (filed 2026-12-18)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "SEC filings (17–18 Dec): Micron filed its FQ1 FY27 Form 10-Q on 18 Dec (period ended 3 Dec 2026), an automatic WKSI shelf registration (Form S-3ASR) on 18 Dec, and its FQ1 FY27 earnings Form 8-K (Ex. 99.1) on 17 Dec. The 10-Q Item 5 also disclosed Rule 10b5-1 executive sale plans adopted during FQ1 by April Arnzen (13 Oct, up to 40,517 sh), Manish Bhatia (8 Nov, up to 75,000 sh) and Mike Cordano (17 Nov, up to 38,003 sh). No new Form 4 insider trades filed since 16 Dec (SEC EDGAR (10-Q; S-3ASR; 8-K), 2026-12-18)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Analyst revisions (18 Dec): following FQ1 FY27 results, multiple brokers trimmed price targets while keeping Buy/Overweight ratings — JPMorgan $1,540 → $1,075, TD Cowen $1,600 → $1,200 (noting an Apple LPDDR5X deal extending beyond 2030 and ~half of 2028 output contracted), Needham $1,650 → $1,100, Raymond James $1,500 → $990 and Freedom Broker $1,600 → $1,250 — while Rosenblatt raised its target $1,900 → $2,000 (Buy) and Goldman Sachs ($1,100), Mizuho ($1,100) and Susquehanna ($1,750) reiterated Buy. S&P Global/StockAnalysis consensus mean PT stands at $1,299 across 48 analysts (42 Buy/Strong Buy, 5 Hold, 1 Sell) (TipRanks; StockAnalysis; TradingView, 2026-12-18)",
-   "url": "https://www.tipranks.com/news/micron-stock-drops-7-despite-record-q1-beat-analysts-slash-price-targets",
-   "kind": "target"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Price (Wed 16 – Fri 18 Dec): MU fell 6.22% (-$53.44) on Fri 18 Dec to $806.37 (open $797.88, high $812.74, low $764.38; 70.3M shares; after hours $804.30), pulling back after surging +7.87% on 16 Dec ($801.79) and +7.24% on 17 Dec ($859.81, intraday high $877.00) into FQ1 FY27 earnings. Despite the record beat and raise, shares sold off as multiple Wall Street analysts cut price targets on peak-margin debate, NAND/consumer softness and export/regulatory single-digit demand headwinds (StockAnalysis; Robinhood / Nasdaq, 2026-12-18)",
-   "url": "https://stockanalysis.com/stocks/mu/history/",
-   "kind": "price"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Taiwan labor — Taoyuan union (18 Dec): the fourth mediation session between Micron and its Taoyuan union broke down again over the 'peace obligation clause'. The union set up booths to assist members in withdrawing from the union to pursue individual mediation; Micron said it remains willing to continue dialogue (CNA, 18 Dec) (CNA (Central News Agency Taiwan), 2026-12-18)",
-   "url": "https://www.cna.com.tw/news/afe/202612180167.aspx",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Buyback surge & +$36.00B authorisation (17–18 Dec): on 17 Dec Micron's Board added $36.00B to the repurchase authorisation (based on FQ1 adj. FCF $36.52B less $175M dividends = $36.34B), lifting total available capacity before Dec buying to $71.16B. Subsequent to FQ1, from 9 Dec through 17 Dec, Micron already repurchased 25M shares for $19.12B (~$765/sh avg per CFO Mark Murphy on the call), leaving $52.04B remaining as of 17 Dec (FQ1 10-Q Note 10 & Item 2). CFO Murphy said capital return will be primarily through opportunistic repurchases without disclosing rate and pace. Inference: executing $19.12B during the pre-earnings quiet period likely used a pre-set company Rule 10b5-1 plan (none disclosed) (SEC EDGAR (FQ1 FY27 10-Q; 8-K); Benzinga Transcript, 2026-12-18)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-   "kind": "buyback"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "DRAMeXchange spot (14–18 Dec): DDR5 16Gb slipped to $51.333 on 18 Dec (from $53.20 on 15 Dec, -3.5%), DDR4 16Gb to $67.00 (from $69.00) and DDR4 8Gb to $39.00 (from $40.143). Weekly NAND flash wafer spot continued softening on 14 Dec: 512Gb TLC fell to $9.375 (from $10.069 on 7 Dec, -6.9%) and 256Gb TLC to $11.571 (from $12.696, -8.9%) (DRAMeXchange (live fetch), 2026-12-18)",
-   "url": "https://www.dramexchange.com/",
-   "kind": "spot"
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "SEC filing: 8-K (filed 2026-12-17)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "FQ1 FY27 earnings & FQ2 guide (17 Dec): Micron beat the top end of guidance with record revenue of $63.61B (+366% YoY, +17.3% QoQ vs $62.16B est), Non-GAAP GM 87.0% (GAAP 86.7%), Non-GAAP EPS $39.93 (GAAP $41.19; vs $38.22–$38.44 est), OCF $48.25B, net CapEx $11.73B, Adj. FCF $36.52B and $119.15B cash & marketable investments. Quarterly dividend declared at $0.15/sh (payable 13 Jan 2027). FQ2 FY27 outlook: revenue $68.0B ± $1.5B, GM ~87%, Non-GAAP OpEx ~$2.39B, Non-GAAP EPS $43.50 ± $1.00 (GAAP $43.15 ± $1.00). CEO Mehrotra said 2027 HBM capacity is sold out and sees HBM TAM tripling in CY27 to $200B (SEC EDGAR (FQ1 FY27 8-K Ex. 99.1), 2026-12-17)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-   "kind": "earnings"
-  },
-  {
-   "date": "2026-12-16",
-   "headline": "Korea (Tue 15 Dec close and 16 Dec pre-market): the KOSPI fell 2.36% to 5,010.04 on foreign net selling of ₩2.8T. SK hynix fell 3.02% to ₩1,155,000 and Samsung Electronics 2.17% to ₩171,700. SK hynix has completed ~99% of its ₩20T buyback (₩19.2T of net purchases since 29 Oct), removing a major source of buying. On 16 Dec at 08:07 KST on NXT pre-market, Samsung traded at ₩171,700 (−1.22%) and SK hynix at ₩1,155,000 (−2.86%) after the hot US PPI print (Korea Times (Yonhap); Digital Times, 2026-12-16)",
-   "url": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down",
    "kind": "news"
   }
  ]
