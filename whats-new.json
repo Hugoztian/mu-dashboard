@@ -1,21 +1,87 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-26 08:24 SGT",
- "from": "2026-12-16",
- "to": "2026-12-26",
+ "updated": "2026-12-30 08:37 SGT",
+ "from": "2026-12-23",
+ "to": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-29",
+   "headline": "SEC filing — Form 144 correction (29 Dec): Director MaryAnn Wright's broker filed a Form 144 covering 5,000 shares ($3.92M); its remarks state it is a correction for the transactions originally reported on 21–23 Dec, already disclosed in her 23 Dec Form 4, rather than a new sale. No new Form 4s since 23 Dec (SEC EDGAR (Form 144), 2026-12-29)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/0001959173-26-009007-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "MU closed $712.35 on 2026-12-29, -8.0% vs $773.92 on 2026-12-22 (StockQuote/AnalystBro official closes)",
+   "url": "https://www.stockquote.io/stocks/MU/history",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Price (Mon 28 – Tue 29 Dec): MU fell 1.83% (-$13.93) on Mon 28 Dec to $746.26 (intraday $725.32–$752.88) and fell 4.54% (-$33.91) on Tue 29 Dec to $712.35 (intraday $708.88–$746.87), down 6.29% since Thu 24 Dec ($760.19) (StockQuote; AnalystBro, 2026-12-29)",
+   "url": "https://www.stockquote.io/stocks/MU/history",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Memory contract prices — NAND turns down in 1Q27 (29 Dec): TrendForce forecasts (third-party estimates) conventional DRAM contract prices to rise 3–8% QoQ in 1Q27, while overall NAND flash contract prices fall 3–8% QoQ, with enterprise SSDs the only stable NAND segment and NAND oversupply expected in 2027. It cites weaker Asian server procurement under tighter US export controls and rising consumer memory inventories (TrendForce, 2026-12-29)",
+   "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "NAND outlook — BNP Paribas bearish scenario (29 Dec): BigGo Finance reports BNP Paribas sees NAND average selling prices potentially turning down from 1Q27, with a worst-case (third-party estimate) cumulative decline of 60–70% over the next four to six quarters; BNP keeps a Neutral rating on Micron. It also reports Samsung is offering DRAM discounts to customers that buy NAND (BigGo Finance, 2026-12-29)",
+   "url": "https://finance.biggo.com/news/82d6a4eb-643f-44c2-8b38-567bdc2654dd",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "DRAMeXchange spot (29 Dec): DDR5 16Gb (4800/5600) was nearly flat at $49.141 on 29 Dec (18:10 GMT+8; $49.167 on 24 Dec), while DDR4 16Gb (3200) fell to $63.625 (from $64.875) and DDR4 8Gb (3200) to $37.900 (from $38.100). Weekly NAND wafer spot, latest print 21 Dec (previously shown: 14 Dec): 512Gb TLC $9.236 (-1.48%) and 256Gb TLC $10.893 (-5.86%) (DRAMeXchange / TrendForce (live fetch), 2026-12-29)",
+   "url": "https://www.dramexchange.com/",
+   "kind": "spot"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Analyst target (28 Dec): CLSA cut its Micron price target to $1,300 from $1,700 and maintained Outperform, lowering its 2027 and 2028 operating profit forecasts (third-party estimates) by 6% and 16% on conservative memory pricing assumptions (AASTOCKS via Longbridge, 2026-12-28)",
+   "url": "https://longbridge.com/en/news/309835381",
+   "kind": "target"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Policy — CXMT removed from Pentagon military-company list (28–29 Dec): Reuters reported on 28 Dec that the US removed CXMT from the Pentagon's Section 1260H list; the notice, formally published 29 Dec, cites a court ruling in Hesai's case and reserves the right to relist CXMT. Separate federal procurement restrictions on CXMT chips remain scheduled for 23 Dec 2027. CXMT held an estimated 9% of 3Q26 DRAM revenue (Counterpoint) (Reuters; eWeek, 2026-12-28)",
+   "url": "https://www.eweek.com/news/cxmt-pentagon-list-procurement-restrictions/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Analyst commentary & hyperscaler demand (28 Dec): Wedbush's Matt Bryson told CNBC that Micron could enter a down cycle if US demand fails to offset lost China demand. The main question, he said, is how China, the US and its allies react over the next roughly 150 days (Benzinga, 2026-12-28)",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64470070/micron-stock-parable-ai-demand-fears-wedbush-analyst-bryson-memory-down-cycle",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Policy — Korean chipmakers' China fab licences expire 31 Dec (28 Dec): The one-year US approvals allowing Samsung Electronics' Xi'an fab and SK hynix's Wuxi and Dalian fabs to receive US chipmaking tools expire on 31 Dec 2026; Tech Times notes the new export bill appears to exempt their existing China fabs from new equipment controls but creates no licence-renewal mechanism (Tech Times, 2026-12-28)",
+   "url": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Policy — Trump will not sign AI chip export bill but will not block it (27 Dec): Reversing his earlier stated plan to sign, President Trump said he would refuse to sign the Export Controls Modernization Act of 2026 (incl. MATCH Act), citing damage to US relations with China, while allowing it to move forward and become law without his signature (Al Jazeera; CNN, 2026-12-27)",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Competition — SK hynix starts HBM4E mass production early (27 Dec): SK hynix began early mass production of 8-High 32GB HBM4E, citing a shift in customer demand toward 8-high products, and said it will supply production-grade units for qualification to multiple global customers. The company claims over 16Gbps per pin and more than 20% better power efficiency than HBM4 (SK hynix Newsroom, 2026-12-27)",
+   "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+   "kind": "news"
+  },
   {
    "date": "2026-12-25",
    "headline": "Competition & LTAs (24–25 Dec): Seoul Economic Daily reports Samsung Electronics and SK hynix have extended memory long-term supply agreements (LTAs) with global Big Tech buyers to seven years (up from five, locking in supply through 2033; Broadcom lifted commitments by $23.5B). Separately, The Korea Times (25 Dec) reports Samsung's DS division targets reclaiming the HBM lead in 2027, with LTAs signed with 10 major customers (10 more in talks), aiming for 60–70% of memory capacity under LTAs by 2030 and HBM4E mass production in 1H27 (Seoul Economic Daily; The Korea Times, 2026-12-25)",
    "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
    "kind": "news"
-  },
-  {
-   "date": "2026-12-24",
-   "headline": "MU closed $760.19 on 2026-12-24, -11.6% vs $859.81 on 2026-12-17 (Nasdaq.com official closes)",
-   "url": "https://www.nasdaq.com/market-activity/stocks/mu/historical",
-   "kind": "price"
   },
   {
    "date": "2026-12-24",
@@ -70,54 +136,6 @@
    "headline": "Analyst target (23 Dec): Phillip Securities maintained Buy on Micron while trimming its price target to $1,800 from $1,950, saying the 36% selloff from June highs went too far (~8.7x FY28E EPS) (TIKR.com, 2026-12-23)",
    "url": "https://www.tikr.com/blog/phillip-securities-1800-target-says-microns-selloff-went-too-far",
    "kind": "target"
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Price (Mon 21 – Tue 22 Dec): MU slipped 0.79% (-$6.36) on Mon 21 Dec to $800.01 and fell 3.26% (-$26.09) on Tue 22 Dec to $773.92 (intraday $747.85–$777.40; after hours ~$780.52), -4.02% since Fri 18 Dec ($806.37), as global chip stocks sold off on US Congress passing stricter China AI-chip export curbs (CNBC; Morningstar; Robinhood / Nasdaq, 2026-12-22)",
-   "url": "https://www.cnbc.com/quotes/MU",
-   "kind": "price"
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Policy — US Congress passes AI chip export package incl. MATCH Act (20–22 Dec): after unanimous Senate consent on 20 Dec, the House voted 331–0 on 21 Dec to pass a standalone China export-control package combining the AI Overwatch Act, Chip Security Act and MATCH Act (pushing allied toolmakers in Japan and the Netherlands to match US curbs on Chinese fabs incl. CXMT and YMTC). The bill awaits President Trump's signature (Politico reports he has not yet signaled whether he will sign), while sparking EU diplomatic pushback and weighing on global chip stocks on 22 Dec (Roll Call; Bloomberg (Japan Times); CNBC; Politico, 2026-12-22)",
-   "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "China cloud memory demand (22 Dec): The Information (via DigitalToday) reports Alibaba, ByteDance and Tencent are negotiating to reduce multi-year DRAM and NAND purchase commitments with Samsung Electronics and SK hynix—and to revise contract terms with YMTC and CXMT—with some seeking price cuts as US AI-chip curbs curb demand for memory paired with AI accelerators (DigitalToday (citing The Information), 2026-12-22)",
-   "url": "https://www.digitaltoday.co.kr/en/view/142166/alibaba-bytedance-tencent-seek-to-cut-memory-contract-volumes-with-samsung-sk-hynix",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "DRAMeXchange spot (21–22 Dec): DRAM spot weakened further on 22 Dec (18:10 GMT+8), with DDR5 16Gb (4800/5600) down to $50.167 (-1.31% session; -2.3% from $51.333 on 18 Dec), DDR4 16Gb (3200) at $66.00 (-1.5% vs $67.00) and DDR4 8Gb (3200) at $38.56 (-1.1% vs $39.00). Weekly NAND wafer spot remains at its 14 Dec print (512Gb TLC $9.375, 256Gb TLC $11.571) (DRAMeXchange / TrendForce (live fetch), 2026-12-22)",
-   "url": "https://www.trendforce.com/price/dram/dram_spot",
-   "kind": "spot"
-  },
-  {
-   "date": "2026-12-21",
-   "headline": "Analyst target (21 Dec): Argus Research (Jim Kelleher) lowered its Micron price target to $1,200 from $1,500 while maintaining Buy, noting FQ1 DRAM and NAND ASP sequential growth slowed from FQ4 while expecting agentic AI and token-intensive inference to keep ASPs rising sequentially at more moderate rates (TipRanks / The Fly, 2026-12-21)",
-   "url": "https://www.tipranks.com/news/the-fly/micron-price-target-lowered-to-1200-from-1500-at-argus-thefly-news",
-   "kind": "target"
-  },
-  {
-   "date": "2026-12-21",
-   "headline": "Competition — 2027 HBM share forecast (21 Dec): Counterpoint Research (estimate, via Seoul Economic Daily) forecasts Samsung Electronics will capture 40% of global HBM shipments in 2027 (+9pp from 31% in 2026), overtaking SK hynix at 37% (-9pp from 46%) on the HBM4 transition, while Micron edges up to 23% (from 22%) in third place (Seoul Economic Daily (Counterpoint Research), 2026-12-21)",
-   "url": "https://en.sedaily.com/business/2026/12/21/samsung-to-overtake-sk-hynix-with-40-percent-hbm-shipment",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Memory cycle & competitors (18–20 Dec): Seoul Economic Daily reports industry forecasts seeing DRAM pricing supported through 2030 by multi-year LTAs (up to 5 years), surging HBM demand and low-power DRAM for smartphones and robots (projecting DRAM ASP ~$2.36/Gb next year). MoneyToday (18 Dec) notes Micron's warning of persistent HBM-driven shortages brightens Samsung Electronics and SK hynix earnings outlooks. At SEMICON, Samsung unveiled its HBM5 roadmap targeting 2x HBM4E performance and zHBM (EMSNows, 18 Dec) (Seoul Economic Daily; EMSNow, 2026-12-20)",
-   "url": "https://en.sedaily.com/business/2026/12/20/dram-prices-soar-on-long-term-contracts-hbm-and-robots",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "Policy — NDAA / MATCH Act (18–19 Dec): after the Senate failed to advance the $1.15T FY2027 NDAA (InsideDefense), senators held last-ditch bipartisan revival talks on 19 Dec over a pre-conferenced version and a potential floor vote on Iran war-powers amendments ahead of the 3 Jan congressional lapse (Jewish Insider via ndaa.ai). The MATCH Act (allied chip-tool controls on CXMT and YMTC) remains tied to the bill's fate (ndaa.ai (Jewish Insider); InsideDefense, 2026-12-19)",
-   "url": "https://ndaa.ai/updates/2026-12-19",
-   "kind": "news"
   }
  ]
 }
