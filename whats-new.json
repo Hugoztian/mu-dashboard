@@ -1,21 +1,111 @@
 {
  "ticker": "MU",
  "name": "Micron",
- "updated": "2026-12-30 08:37 SGT",
- "from": "2026-12-23",
- "to": "2026-12-30",
+ "updated": "2027-01-02 08:24 SGT",
+ "from": "2026-12-26",
+ "to": "2027-01-02",
  "items": [
   {
-   "date": "2026-12-29",
-   "headline": "SEC filing — Form 144 correction (29 Dec): Director MaryAnn Wright's broker filed a Form 144 covering 5,000 shares ($3.92M); its remarks state it is a correction for the transactions originally reported on 21–23 Dec, already disclosed in her 23 Dec Form 4, rather than a new sale. No new Form 4s since 23 Dec (SEC EDGAR (Form 144), 2026-12-29)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/0001959173-26-009007-index.htm",
+   "date": "2027-01-02",
+   "headline": "Competition — SK hynix CEO 2027 New Year message (2 Jan): Kwak Noh-Jung said memory is becoming more important as AI develops, but technology competition and market volatility are increasing; SK hynix will keep investing in R&D and production and accelerate globalisation (MoneyToday, 2027-01-02)",
+   "url": "https://www.mt.co.kr/en/industry/2027/01/02/2027010208511212412",
+   "kind": "news"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Policy — Export Controls Modernization Act becomes law without Trump's signature (1 Jan): The Financial Express reported that President Trump allowed S. 6088, which includes the MATCH Act, to become law unsigned. It tightens licensing for advanced chips and expands controls on chipmaking equipment supplied by US allies; the official GovInfo bill record checked on 2 Jan had not yet recorded the final action (Financial Express, 2027-01-01)",
+   "url": "https://www.financialexpress.com/world-news/how-the-new-us-chip-law-could-hit-china-nvidia-and-global-trade/4424006/",
+   "kind": "news"
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "NAND inventory — consumer SSDs set to get cheaper (1 Jan): Tom's Hardware cites TrendForce forecasts (third-party estimates) of lower 1Q27 client SSD contract prices and NAND oversupply in 2027; NAND makers cut wafer prices to reduce inventories, independent SSD makers are discounting excess stock, and enterprise SSD contract prices are expected to be flat (Tom's Hardware, 2027-01-01)",
+   "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "SEC filing: 4 (filed 2026-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000007/0001354116-26-000007-index.htm",
    "kind": "filing"
   },
   {
-   "date": "2026-12-29",
-   "headline": "MU closed $712.35 on 2026-12-29, -8.0% vs $773.92 on 2026-12-22 (StockQuote/AnalystBro official closes)",
+   "date": "2026-12-31",
+   "headline": "SEC filing: 4/A (filed 2026-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000006/0001354116-26-000006-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Insider Form 4/A (31 Dec): Director MaryAnn Wright amended her 23 Dec Form 4 to report that the 5,000 shares sold on 21–23 Dec had been rescinded in her broker's error account because of a broker error, temporarily restoring her direct holding to 23,333 shares (SEC EDGAR (Form 4/A), 2026-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000006/0001354116-26-000006-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Insider Form 4 (31 Dec): Director MaryAnn Wright reported the rebooking on 29 Dec of the same 5,000-share sale (~$3.92M; 2,000 sh at $798.96, 1,500 at $776.51, 1,500 at $769.00) through her broker's error account, not under a 10b5-1 plan, leaving 18,333 shares directly held. This corrects the previously reported sale and is not an additional 5,000-share disposal (SEC EDGAR (Form 4), 2026-12-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000007/0001354116-26-000007-index.htm",
+   "kind": "filing"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "MU closed $680.03 on 2026-12-31, -10.5% vs $760.19 on 2026-12-24 (StockQuote/MarketWatch official closes)",
    "url": "https://www.stockquote.io/stocks/MU/history",
    "kind": "price"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Price (Wed 30 – Thu 31 Dec): MU fell 1.98% (-$14.13) on Wed 30 Dec to $698.22 (intraday $694.16–$720.25) and fell 2.61% (-$18.19) on Thu 31 Dec to $680.03 (intraday $672.47–$698.00), down 4.54% over the two sessions and marking nine consecutive lower closes; neither daily move reached 5%. MU ended 2026 up 138.3% from $285.41 on 31 Dec 2025. US markets were closed Fri 1 Jan 2027 for New Year's Day (StockQuote; MarketWatch, 2026-12-31)",
+   "url": "https://www.stockquote.io/stocks/MU/history",
+   "kind": "price"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Memory contract prices — TrendForce lowers 1Q27 PC DRAM forecast (31 Dec): TrendForce said PC DRAM contract prices were largely flat in December and lowered its 1Q27 forecast (third-party estimate) to flat to slightly up (0% to +5% QoQ, from +3% to +8%, per Yonhap), citing rising PC OEM inventories, lower 2027 demand and US restrictions weighing on server demand. Spot prices kept falling and are now generally below contract prices (TrendForce, 2026-12-31)",
+   "url": "https://www.trendforce.com/research/download/RP261231CP",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Memory contract prices — DDR5 chip and NAND turn down in December (31 Dec): DRAMeXchange data (third-party estimates) show the DDR5 16Gb chip contract price fell 9.8% MoM to $46 from $51, DDR4 8Gb was flat at $28, and NAND 128Gb MLC fell 13.9% to $24.25 (-20.8% over two months). PC OEMs held 12–15 weeks of DRAM inventory, up from 7–10 weeks at the start of 4Q26 (Yonhap via ArabHardware; HWBusters, 2026-12-31)",
+   "url": "https://arabhardware.net/en/news/dram-contract-prices-december",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "Policy — Samsung and SK hynix face delayed renewal of China fab permits (31 Dec): Annual US approvals for bringing chipmaking equipment to Samsung's Xi'an NAND fab and SK hynix's Wuxi DRAM and Dalian NAND fabs expired 31 Dec; both companies were still discussing 2027 plans with the US Bureau of Industry and Security. Without renewal, controlled equipment and parts need individual permits; existing installed equipment can continue to operate (Chosunbiz, 2026-12-31)",
+   "url": "https://biz.chosun.com/en/en-it/2026/12/31/ZWB7R5QCKZHBLOLXNHNQY5A5VE/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "DRAMeXchange spot (31 Dec): DDR5 16Gb (4800/5600) fell to $47.729 (-1.38% session; -2.9% vs $49.141 on 29 Dec; -2.9% vs $49.167 on 24 Dec), DDR4 16Gb (3200) to $60.625 (-1.82%; -4.7% vs 29 Dec) and DDR4 8Gb (3200) to $37.400 (-0.53%). Weekly NAND wafer spot remains dated 21 Dec (512Gb TLC $9.236, 256Gb TLC $10.893) (DRAMeXchange / TrendForce (live fetch), 2026-12-31)",
+   "url": "https://www.dramexchange.com/",
+   "kind": "spot"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Competition — SK hynix orders $6.9B of ASML equipment (30 Dec): SK hynix agreed to buy €6.53B (about $6.9B) of deep ultraviolet (DUV) lithography equipment from ASML, with deliveries through 2028, to meet medium- and long-term memory demand (Reuters, 2026-12-30)",
+   "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Mobile DRAM — Apple reportedly accepts ~30% Samsung price increase (30 Dec): Seoul Economic Daily reported, citing Sigmaintell, that Apple agreed to pay Samsung about 30% more for mobile DRAM as suppliers shift capacity to AI memory. Sigmaintell forecasts (third-party estimates) 1Q27 contract prices up 21% QoQ for 4GB LPDDR4X and 13% for 12GB LPDDR5X (Seoul Economic Daily via Invezz, 2026-12-30)",
+   "url": "https://invezz.com/news/2026/12/30/apple-set-to-pay-samsung-30-more-for-dram-heres-why/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Hyperscaler capex — five tech giants projected to spend $1.2T in 2027 (30 Dec): The Financial Times reported a Visible Alpha estimate (third-party) that Amazon, Google, Meta, Microsoft and Oracle will spend a combined $1.2 trillion in 2027, more than the rest of the S&P 500; the five spent $610B in the first nine months of 2026 (Financial Times via PYMNTS, 2026-12-30)",
+   "url": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/",
+   "kind": "news"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "SEC filing — Form 144 correction (29 Dec): Director MaryAnn Wright's broker filed a Form 144 covering 5,000 shares ($3.92M); its remarks state it is a correction for the transactions originally reported on 21–23 Dec, already disclosed in her 23 Dec Form 4, rather than a new sale. Update: Wright filed a Form 4/A and a correcting Form 4 on 31 Dec 2026 (SEC EDGAR (Form 144), 2026-12-29)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/0001959173-26-009007-index.htm",
+   "kind": "filing"
   },
   {
    "date": "2026-12-29",
@@ -76,66 +166,6 @@
    "headline": "Competition — SK hynix starts HBM4E mass production early (27 Dec): SK hynix began early mass production of 8-High 32GB HBM4E, citing a shift in customer demand toward 8-high products, and said it will supply production-grade units for qualification to multiple global customers. The company claims over 16Gbps per pin and more than 20% better power efficiency than HBM4 (SK hynix Newsroom, 2026-12-27)",
    "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
    "kind": "news"
-  },
-  {
-   "date": "2026-12-25",
-   "headline": "Competition & LTAs (24–25 Dec): Seoul Economic Daily reports Samsung Electronics and SK hynix have extended memory long-term supply agreements (LTAs) with global Big Tech buyers to seven years (up from five, locking in supply through 2033; Broadcom lifted commitments by $23.5B). Separately, The Korea Times (25 Dec) reports Samsung's DS division targets reclaiming the HBM lead in 2027, with LTAs signed with 10 major customers (10 more in talks), aiming for 60–70% of memory capacity under LTAs by 2030 and HBM4E mass production in 1H27 (Seoul Economic Daily; The Korea Times, 2026-12-25)",
-   "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-24",
-   "headline": "Price (Wed 23 – Thu 24 Dec): MU edged down 0.37% (-$2.89) on Wed 23 Dec to $771.03 (intraday $755.50–$778.65) and fell 1.41% (-$10.84) on Thu 24 Dec (Christmas Eve 1:00 PM ET early close) to $760.19 (intraday $755.28–$783.35), down 1.77% since Tue 22 Dec ($773.92). US markets were closed Fri 25 Dec for Christmas Day (StockQuote; YCharts, 2026-12-24)",
-   "url": "https://www.stockquote.io/stocks/MU/history",
-   "kind": "price"
-  },
-  {
-   "date": "2026-12-24",
-   "headline": "Policy — Trump says he will sign AI chip export bill (24 Dec): President Trump told NBC News he plans to sign the Export Controls Modernization Act of 2026 (passed 331–0 by the House on 21 Dec, combining the AI Overwatch Act, Chip Security Act and MATCH Act targeting allied chip-tool curbs on Chinese fabs incl. CXMT and YMTC), ahead of the 2 Jan signing deadline (SiliconANGLE; Forbes; Al Jazeera, 2026-12-24)",
-   "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
-   "kind": "news"
-  },
-  {
-   "date": "2026-12-24",
-   "headline": "DRAMeXchange spot (24 Dec): DRAM spot weakened further on 24 Dec (18:10 GMT+8), with DDR5 16Gb (4800/5600) breaking below $50 to $49.167 (-0.67% session; -2.0% from $50.167 on 22 Dec), DDR4 16Gb (3200) at $64.875 (-0.95%) and DDR4 8Gb (3200) at $38.100 (-0.52%). Weekly NAND wafer spot remains at its 14 Dec print (512Gb TLC $9.375, 256Gb TLC $11.571) (DRAMeXchange / TrendForce (live fetch), 2026-12-24)",
-   "url": "https://www.trendforce.com/price/dram/dram_spot",
-   "kind": "spot"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "SEC filing: 4 (filed 2026-12-23)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/0001354116-26-000004-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "SEC filing: SCHEDULE 13G (filed 2026-12-23)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/0001104659-26-140573-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "SEC filing: DEFA14A (filed 2026-12-23)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140314/0001104659-26-140314-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "SEC filings — 9.6% Wolfspeed stake & proxy supplement (23 Dec): Micron filed Schedule 13G disclosing a 9.6% passive stake in Wolfspeed (5,721,299 common shares issued 18 Dec plus pre-funded warrants for 2,883,398 shares capped at 9.99% beneficial ownership), tied to its $600M deal announced 17 Dec ($200M equity plus a New York cleanroom and land for Micron's first U.S. HBM advanced packaging site from 2028). Micron also filed DEFA14A solely correcting the 18 Nov 2026 Record Date share count to 1,134,663,328 for the 14 Jan 2027 Annual Meeting (SEC EDGAR (Schedule 13G & DEFA14A); TIKR.com, 2026-12-23)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/0001104659-26-140573-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Insider Form 4 (23 Dec): Director MaryAnn Wright sold 5,000 shares (~$3.92M) across three open-market non-10b5-1 sales on 21–23 Dec (2,000 sh at $798.96, 1,500 sh at $776.51, 1,500 sh at $769.00), leaving 18,333 shares held directly (SEC EDGAR (Form 4), 2026-12-23)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/0001354116-26-000004-index.htm",
-   "kind": "filing"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Analyst target (23 Dec): Phillip Securities maintained Buy on Micron while trimming its price target to $1,800 from $1,950, saying the 36% selloff from June highs went too far (~8.7x FY28E EPS) (TIKR.com, 2026-12-23)",
-   "url": "https://www.tikr.com/blog/phillip-securities-1800-target-says-microns-selloff-went-too-far",
-   "kind": "target"
   }
  ]
 }
